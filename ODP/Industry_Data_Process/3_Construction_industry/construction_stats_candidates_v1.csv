@@ -1,0 +1,261 @@
+﻿src,jipyo,code,table,item_code,item_name,group,cycle,start,end,unit
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306221AA,시멘트,계정코드,A,1965,2025,2020=100
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306221AA,시멘트,계정코드,M,196501,202610,2020=100
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306221AA,시멘트,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),30622AA,시멘트,계정코드,A,1965,2025,2020=100
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),30622AA,시멘트,계정코드,M,196501,202610,2020=100
+ECOS,시멘트_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),30622AA,시멘트,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,레미콘_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306231AA,레미콘,계정코드,A,1970,2025,2020=100
+ECOS,레미콘_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306231AA,레미콘,계정코드,M,197001,202610,2020=100
+ECOS,레미콘_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),306231AA,레미콘,계정코드,Q,1970Q1,2026Q3,2020=100
+ECOS,원목_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),101311AA,원목,계정코드,A,1965,2025,2020=100
+ECOS,원목_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),101311AA,원목,계정코드,M,196501,202610,2020=100
+ECOS,원목_생산자물가지수,404Y014,4.1.1.1. 생산자물가지수(기본분류),101311AA,원목,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30621302AA,내화시멘트,계정코드,A,1990,2025,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30621302AA,내화시멘트,계정코드,M,199001,202610,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30621302AA,내화시멘트,계정코드,Q,1990Q1,2026Q3,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622101AA,포틀랜드시멘트,계정코드,A,1965,2025,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622101AA,포틀랜드시멘트,계정코드,M,196501,202610,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622101AA,포틀랜드시멘트,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622102AA,고로슬래그시멘트,계정코드,A,1980,2025,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622102AA,고로슬래그시멘트,계정코드,M,198001,202610,2020=100
+ECOS,시멘트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30622102AA,고로슬래그시멘트,계정코드,Q,1980Q1,2026Q3,2020=100
+ECOS,레미콘_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30623101AA,레미콘,계정코드,A,1970,2025,2020=100
+ECOS,레미콘_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30623101AA,레미콘,계정코드,M,197001,202610,2020=100
+ECOS,레미콘_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30623101AA,레미콘,계정코드,Q,1970Q1,2026Q3,2020=100
+ECOS,모래_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),20122101AA,모래,계정코드,A,1975,2025,2020=100
+ECOS,모래_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),20122101AA,모래,계정코드,M,197501,202610,2020=100
+ECOS,모래_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),20122101AA,모래,계정코드,Q,1975Q1,2026Q3,2020=100
+ECOS,원목_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),10131101AA,원목,계정코드,A,1965,2025,2020=100
+ECOS,원목_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),10131101AA,원목,계정코드,M,196501,202610,2020=100
+ECOS,원목_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),10131101AA,원목,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,MDF(중밀도섬유판),404Y016,4.1.1.3. 생산자물가지수(품목별),30311302AA,중밀도섬유판(MDF),계정코드,A,1965,2025,2020=100
+ECOS,MDF(중밀도섬유판),404Y016,4.1.1.3. 생산자물가지수(품목별),30311302AA,중밀도섬유판(MDF),계정코드,M,196501,202610,2020=100
+ECOS,MDF(중밀도섬유판),404Y016,4.1.1.3. 생산자물가지수(품목별),30311302AA,중밀도섬유판(MDF),계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,PB(파티클보드),404Y016,4.1.1.3. 생산자물가지수(품목별),30311301AA,파티클보드(PB),계정코드,A,1965,2025,2020=100
+ECOS,PB(파티클보드),404Y016,4.1.1.3. 생산자물가지수(품목별),30311301AA,파티클보드(PB),계정코드,M,196501,202610,2020=100
+ECOS,PB(파티클보드),404Y016,4.1.1.3. 생산자물가지수(품목별),30311301AA,파티클보드(PB),계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,유성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561101AA,유성페인트,계정코드,A,1965,2025,2020=100
+ECOS,유성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561101AA,유성페인트,계정코드,M,196501,202610,2020=100
+ECOS,유성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561101AA,유성페인트,계정코드,Q,1965Q1,2026Q3,2020=100
+ECOS,수성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561102AA,수성페인트,계정코드,A,1970,2025,2020=100
+ECOS,수성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561102AA,수성페인트,계정코드,M,197001,202610,2020=100
+ECOS,수성페인트_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561102AA,수성페인트,계정코드,Q,1970Q1,2026Q3,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521108AA,폴리우레탄수지,계정코드,A,1985,2025,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521108AA,폴리우레탄수지,계정코드,M,198501,202610,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521108AA,폴리우레탄수지,계정코드,Q,1985Q1,2026Q3,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561103AA,우레탄도료,계정코드,A,2000,2025,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561103AA,우레탄도료,계정코드,M,200001,202610,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561103AA,우레탄도료,계정코드,Q,2000Q1,2026Q3,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30572402AA,우레탄발포제품,계정코드,A,1990,2025,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30572402AA,우레탄발포제품,계정코드,M,199001,202610,2020=100
+ECOS,우레탄도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30572402AA,우레탄발포제품,계정코드,Q,1990Q1,2026Q3,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521106AA,에폭시수지,계정코드,A,1980,2025,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521106AA,에폭시수지,계정코드,M,198001,202610,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30521106AA,에폭시수지,계정코드,Q,1980Q1,2026Q3,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561104AA,에폭시도료,계정코드,A,2000,2025,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561104AA,에폭시도료,계정코드,M,200001,202610,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30561104AA,에폭시도료,계정코드,Q,2000Q1,2026Q3,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30931103AA,에폭시인쇄회로기판,계정코드,A,1995,2025,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30931103AA,에폭시인쇄회로기판,계정코드,M,199501,202610,2020=100
+ECOS,에폭시도료_생산자물가지수,404Y016,4.1.1.3. 생산자물가지수(품목별),30931103AA,에폭시인쇄회로기판,계정코드,Q,1995Q1,2026Q3,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30212201AA,파일및셔닐직물,계정코드,A,2005,2025,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30212201AA,파일및셔닐직물,계정코드,M,200501,202610,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30212201AA,파일및셔닐직물,계정코드,Q,2005Q1,2026Q3,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623204AA,콘크리트파일,계정코드,A,1975,2025,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623204AA,콘크리트파일,계정코드,M,197501,202610,2020=100
+ECOS,PHC파일지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623204AA,콘크리트파일,계정코드,Q,1975Q1,2026Q3,2020=100
+ECOS,인조대리석지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623202AA,인조대리석,계정코드,A,2014,2025,2020=100
+ECOS,인조대리석지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623202AA,인조대리석,계정코드,M,201401,202610,2020=100
+ECOS,인조대리석지수(후보),404Y016,4.1.1.3. 생산자물가지수(품목별),30623202AA,인조대리석,계정코드,Q,2014Q1,2026Q3,2020=100
+ECOS,주택담보대출/M2,161Y005,"1.1.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS00,"M2(평잔,계절조정계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y005,"1.1.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS00,"M2(평잔,계절조정계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y005,"1.1.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS00,"M2(평잔,계절조정계열)",계정항목,Q,2026Q1,2026Q1,십억원
+ECOS,주택담보대출/M2,161Y005,"1.1.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS11,"[참고] 구 M2(평잔, 계절조정계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y005,"1.1.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS11,"[참고] 구 M2(평잔, 계절조정계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA16,"[참고] 구 M2(평잔, 원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA16,"[참고] 구 M2(평잔, 원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y006,"1.1.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA16,"[참고] 구 M2(평잔, 원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y007,"1.1.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y007,"1.1.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y007,"1.1.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열)",계정항목,Q,2026Q1,2026Q1,십억원
+ECOS,주택담보대출/M2,161Y007,"1.1.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS11,"[참고] 구 M2(말잔, 계절조정계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y007,"1.1.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS11,"[참고] 구 M2(말잔, 계절조정계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2 (말잔,원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2 (말잔,원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2 (말잔,원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA16,"[참고] 구 M2(말잔, 원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA16,"[참고] 구 M2(말잔, 원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y008,"1.1.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA16,"[참고] 구 M2(말잔, 원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y009,"1.1.3.2.1. M2 경제주체별 보유현황(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열) 1)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y009,"1.1.3.2.1. M2 경제주체별 보유현황(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열) 1)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y009,"1.1.3.2.1. M2 경제주체별 보유현황(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열) 1)",계정항목,Q,2026Q1,2026Q1,십억원
+ECOS,주택담보대출/M2,161Y010,"1.1.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y010,"1.1.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y010,"1.1.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y011,"1.1.3.2.3. M2 경제주체별 보유현황(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열) 1)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y011,"1.1.3.2.3. M2 경제주체별 보유현황(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열) 1)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y011,"1.1.3.2.3. M2 경제주체별 보유현황(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열) 1)",계정항목,Q,2026Q1,2026Q1,십억원
+ECOS,주택담보대출/M2,161Y012,"1.1.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y012,"1.1.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y012,"1.1.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y013,1.1.3.3.1. M2 기관별 구성내역(평잔),BBJA00,M2(평잔),계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y013,1.1.3.3.1. M2 기관별 구성내역(평잔),BBJA00,M2(평잔),계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y013,1.1.3.3.1. M2 기관별 구성내역(평잔),BBJA00,M2(평잔),계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,161Y014,1.1.3.3.2. M2 기관별 구성내역(말잔),BBIA00,M2(말잔),계정항목,A,2003,2025,십억원
+ECOS,주택담보대출/M2,161Y014,1.1.3.3.2. M2 기관별 구성내역(말잔),BBIA00,M2(말잔),계정항목,M,200310,202609,십억원
+ECOS,주택담보대출/M2,161Y014,1.1.3.3.2. M2 기관별 구성내역(말잔),BBIA00,M2(말잔),계정항목,Q,2003Q4,2026Q3,십억원
+ECOS,주택담보대출/M2,181Y001,1.6.1.1.1. 차주당 가계대출 신규취급액,F001,주택담보대출 ,계정항목,A,2013,2025,십만원
+ECOS,주택담보대출/M2,181Y001,1.6.1.1.1. 차주당 가계대출 신규취급액,F001,주택담보대출 ,계정항목,Q,2013Q1,2026Q3,십만원
+ECOS,주택담보대출/M2,181Y002,1.6.1.2.1. 차주당 가계대출 잔액,F001,주택담보대출,계정항목,A,2013,2025,십만원
+ECOS,주택담보대출/M2,181Y002,1.6.1.2.1. 차주당 가계대출 잔액,F001,주택담보대출,계정항목,Q,2013Q1,2026Q3,십만원
+ECOS,주택담보대출/M2,181Y013,1.6.2.1.1. 가계대출 신규취급액 비중,F001,주택담보대출,계정항목,A,2013,2025,%
+ECOS,주택담보대출/M2,181Y013,1.6.2.1.1. 가계대출 신규취급액 비중,F001,주택담보대출,계정항목,Q,2013Q1,2026Q3,%
+ECOS,주택담보대출/M2,181Y016,1.6.2.2.1. 가계대출 잔액 비중,F001,주택담보대출,계정항목,A,2013,2025,%
+ECOS,주택담보대출/M2,181Y016,1.6.2.2.1. 가계대출 잔액 비중,F001,주택담보대출,계정항목,Q,2013Q1,2026Q3,%
+ECOS,주택담보대출/M2,101Y003,"1.7.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열)",계정항목,A,1986,2003,십억원
+ECOS,주택담보대출/M2,101Y003,"1.7.3.1.1. M2 상품별 구성내역(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열)",계정항목,M,198601,200409,십억원
+ECOS,주택담보대출/M2,101Y004,"1.7.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,A,1986,2003,십억원
+ECOS,주택담보대출/M2,101Y004,"1.7.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,M,198601,200409,십억원
+ECOS,주택담보대출/M2,101Y004,"1.7.3.1.2. M2 상품별 구성내역(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,Q,1986Q1,2004Q3,십억원
+ECOS,주택담보대출/M2,101Y001,"1.7.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열)",계정항목,A,1970,2003,십억원
+ECOS,주택담보대출/M2,101Y001,"1.7.3.1.3. M2 상품별 구성내역(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열)",계정항목,M,197001,200409,십억원
+ECOS,주택담보대출/M2,101Y002,"1.7.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,A,1960,2003,십억원
+ECOS,주택담보대출/M2,101Y002,"1.7.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,M,196001,200409,십억원
+ECOS,주택담보대출/M2,101Y002,"1.7.3.1.4. M2 상품별 구성내역(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,Q,1960Q1,2004Q3,십억원
+ECOS,주택담보대출/M2,101Y006,"1.7.3.2.1. M2 경제주체별 보유현황(평잔, 계절조정계열)",BBHS00,"M2(평잔, 계절조정계열) 1)",계정항목,M,200112,200409,십억원
+ECOS,주택담보대출/M2,101Y015,"1.7.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,A,2002,2003,십억원
+ECOS,주택담보대출/M2,101Y015,"1.7.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,M,200112,200409,십억원
+ECOS,주택담보대출/M2,101Y015,"1.7.3.2.2. M2 경제주체별 보유현황(평잔, 원계열)",BBHA00,"M2(평잔, 원계열)",계정항목,Q,2002Q1,2004Q3,십억원
+ECOS,주택담보대출/M2,101Y005,"1.7.3.2.3. M2 경제주체별 보유현황(말잔, 계절조정계열)",BBGS00,"M2(말잔, 계절조정계열) 1)",계정항목,M,200112,200409,십억원
+ECOS,주택담보대출/M2,101Y014,"1.7.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,A,2001,2003,십억원
+ECOS,주택담보대출/M2,101Y014,"1.7.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,M,200112,200409,십억원
+ECOS,주택담보대출/M2,101Y014,"1.7.3.2.4. M2 경제주체별 보유현황(말잔, 원계열)",BBGA00,"M2(말잔, 원계열)",계정항목,Q,2001Q4,2004Q3,십억원
+ECOS,주택담보대출/M2,101Y008,1.7.3.3.1. M2 기관별구성내역(평잔),BBJA00,M2(평잔),계정항목,A,1986,2003,십억원
+ECOS,주택담보대출/M2,101Y008,1.7.3.3.1. M2 기관별구성내역(평잔),BBJA00,M2(평잔),계정항목,M,198601,200409,십억원
+ECOS,주택담보대출/M2,101Y008,1.7.3.3.1. M2 기관별구성내역(평잔),BBJA00,M2(평잔),계정항목,Q,1986Q1,2004Q3,십억원
+ECOS,주택담보대출/M2,101Y007,1.7.3.3.2. M2 기관별구성내역(말잔),BBIA00,M2(말잔),계정항목,A,1960,2003,십억원
+ECOS,주택담보대출/M2,101Y007,1.7.3.3.2. M2 기관별구성내역(말잔),BBIA00,M2(말잔),계정항목,M,196001,200409,십억원
+ECOS,주택담보대출/M2,101Y007,1.7.3.3.2. M2 기관별구성내역(말잔),BBIA00,M2(말잔),계정항목,Q,1960Q1,2004Q3,십억원
+KOSIS,국내_건설수주액 / 토목_수주액,101,공사지역/공종별 건설수주액(경상),DT_1G1B035,건설경기동향조사,국가데이터처,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,공사지역/발주자별 건설수주액(경상),DT_1G1B034,건설경기동향조사,국가데이터처,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,365,국내건설수주액,TX_36505_A000,국내건설수주동향조사,대한건설협회,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_7.2;
+KOSIS,국내_건설수주액 / 토목_수주액,101,공종별(국내대규모공사) 건설수주액(경상),DT_1G1B013,건설경기동향조사,국가데이터처,,1995,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,발주자/공종별 건설수주액(경상),DT_1G1B002,건설경기동향조사,국가데이터처,,1976,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,발주자별(국내대규모공사) 건설수주액(경상),DT_1G1B011,건설경기동향조사,국가데이터처,,1995,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,건설수주액(계절조정),DT_1G1B045,건설경기동향조사,국가데이터처,,1990,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,발주자/공종별 수주건수(경상),DT_1G1B022,건설경기동향조사,국가데이터처,,1976,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,326,지역별 수주현황,DT_ICAK_001,해외건설수주통계,해외건설협회,,2000,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_19.2;
+KOSIS,국내_건설수주액 / 토목_수주액,326,공종별 수주실적,DT_ICAK_003,해외건설수주통계,해외건설협회,,2000,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_19.2;
+KOSIS,국내_건설수주액 / 토목_수주액,326,국가별 수주실적,DT_ICAK_002,해외건설수주통계,해외건설협회,,2000,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_19.2;
+KOSIS,국내_건설수주액 / 토목_수주액,462,미지급 프로젝트 기획업무 소요 비용(예상 계약 금액 대비),DT_462001_018,건축서비스산업실태조사,건축공간연구원,,2021,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_002.2;M1_002_001.3;
+KOSIS,국내_건설수주액 / 토목_수주액,462,민간프로젝트 연간 수주액 상위 3개 계약유형,DT_462001_012,건축서비스산업실태조사,건축공간연구원,,2021,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_002.2;M1_002_001.3;
+KOSIS,국내_건설수주액 / 토목_수주액,462,민간프로젝트 대가 산정 방식별 수주건수 및 평균 대가 - 실비정액가산방식,DT_462001_015,건축서비스산업실태조사,건축공간연구원,,2021,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_002.2;M1_002_001.3;
+KOSIS,국내_건설수주액 / 토목_수주액,462,업무분야별 수주액 평균 비중,DT_462001_009,건축서비스산업실태조사,건축공간연구원,,2021,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_002.2;M1_002_001.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,발주자/공종별 건설수주액(경상),DT_1G1B002,건설경기동향조사,국가데이터처,,1976,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,365,국내건설수주액,TX_36505_A000,국내건설수주동향조사,대한건설협회,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_7.2;
+KOSIS,국내_건설수주액 / 토목_수주액,101,공사지역/공종별 건설수주액(경상),DT_1G1B035,건설경기동향조사,국가데이터처,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,공종별(국내대규모공사) 건설수주액(경상),DT_1G1B013,건설경기동향조사,국가데이터처,,1995,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,369,업종별 세분공종별 도급별 계약실적,DT_369001_003,설비건설업통계조사,대한기계설비건설협회,,2013,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_10.2;369_36901_A01.3;369_36901_A01_A01.4;
+KOSIS,국내_건설수주액 / 토목_수주액,369,업종별 세분공종별 도급별 기성실적,DT_369001_023,설비건설업통계조사,대한기계설비건설협회,,2013,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_10.2;369_36901_A01.3;369_36901_A01_a02.4;
+KOSIS,국내_건설수주액 / 토목_수주액,101,발주자/공종별 수주건수(경상),DT_1G1B022,건설경기동향조사,국가데이터처,,1976,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,101,건설수주액(계절조정),DT_1G1B045,건설경기동향조사,국가데이터처,,1990,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_1.2;H12.3;
+KOSIS,국내_건설수주액 / 토목_수주액,142,건설공사 수주총액,DT_D40214,중소기업실태조사,중소벤처기업부,,2016,2016,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J2.1;J2_19.2;142_MT_BTITLE_1_13.3;142_MT_BTITLE_1_13_3.4;142_MT_BTITLE_1_13_3_4.5;
+KOSIS,국내_건설수주액 / 토목_수주액,142,건설공사 수주총액,DT_E40211,중소기업실태조사,중소벤처기업부,,2017,2017,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J2.1;J2_19.2;142_MT_BTITLE_1_10.3;142_MT_BTITLE_1_10_003.4;142_MT_BTITLE_1_10_003_003.5;
+KOSIS,국내_건설수주액 / 토목_수주액,142,건설공사수주총액,DT_14201S_C113,중소기업실태조사,중소벤처기업부,,2014,2015,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J2.1;J2_19.2;142_18.3;142_18_01.4;142_18_01_003.5;
+KOSIS,국내_건설수주액 / 토목_수주액,369,업종별 세분공종별 도급별 기성실적,TX_369_2009_H1106,설비건설업통계조사,대한기계설비건설협회,,1990,2012,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_10.2;369_36901_A02.3;369_36901_003.4;
+KOSIS,국내_건설수주액 / 토목_수주액,369,업종별 세분공종별 도급별 계약실적,TX_369_2009_H1017,설비건설업통계조사,대한기계설비건설협회,,1995,2012,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_10.2;369_36901_A02.3;369_36901_002.4;
+KOSIS,주택인허가,116,주택건설 준공실적(월계),DT_MLTM_5372,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 인허가실적(월별 누계),DT_MLTM_1952,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,부문별 주택건설 인허가실적(월별 누계),DT_MLTM_1946,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 인허가실적(월별 누계),DT_MLTM_1948,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 착공실적(월계),DT_MLTM_5388,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 착공실적(월계),DT_MLTM_5387,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 준공실적(월계),DT_MLTM_5374,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 준공실적(월계),DT_MLTM_5373,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,주택건설 착공실적(월계),DT_MLTM_5386,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 인허가실적,DT_MLTM_668,주택건설실적통계,국토교통부,,2007,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,지역별 주택건설 인허가실적,DT_MLTM_666,주택건설실적통계,국토교통부,,1990,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,101,주택건설 인허가실적,DT_1YL7501E,주택건설실적통계,국토교통부,,1990,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_03_01&vwcd=MT_GTITLE01&parmTabId=M_01_01&parentId=107.1;
+KOSIS,주택인허가,116,부문별 주택건설 인허가실적,DT_MLTM_626,주택건설실적통계,국토교통부,,2009,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택건설 인허가실적 총괄,DT_MLTM_618,주택건설실적통계,국토교통부,,2011,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 인허가실적,DT_MLTM_664,주택건설실적통계,국토교통부,,2004,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 착공실적(월계),DT_MLTM_5388,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택건설 착공실적(월계),DT_MLTM_5386,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택건설 준공실적(월계),DT_MLTM_5372,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,부문별 주택건설 인허가실적(월별 누계),DT_MLTM_1946,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,101,주택건설 인허가실적,DT_1YL7501E,주택건설실적통계,국토교통부,,1990,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_03_01&vwcd=MT_GTITLE01&parmTabId=M_01_01&parentId=107.1;
+KOSIS,주택인허가,116,주택유형별 주택건설 준공실적(월계),DT_MLTM_5373,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 착공실적(월계),DT_MLTM_5387,주택건설실적통계,국토교통부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_002.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 준공실적(월계),DT_MLTM_5374,주택건설실적통계,국토교통부,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_003.3;
+KOSIS,주택인허가,116,주택건설 분양실적(공동주택),DT_MLTM_5557,주택건설실적통계,국토교통부,,2013,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;I1_9_004.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 인허가실적(월별 누계),DT_MLTM_1948,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택규모별 주택건설 인허가실적(월별 누계),DT_MLTM_1952,주택건설실적통계,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,지역별 주택건설 인허가실적,DT_MLTM_666,주택건설실적통계,국토교통부,,1990,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택유형별 주택건설 인허가실적,DT_MLTM_664,주택건설실적통계,국토교통부,,2004,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,부문별 주택건설 인허가실적,DT_MLTM_626,주택건설실적통계,국토교통부,,2009,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택인허가,116,주택건설 인허가실적 총괄,DT_MLTM_618,주택건설실적통계,국토교통부,,2011,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;116_11626_001.3;
+KOSIS,주택미분양,133,7.5.1 종합부동산세 기타주택 합산배제 현황[2008~],DT_133N_A751,국세통계,국세청,,2008,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_8.2;133_13301_200.3;133_13301_200_70.4;133_13301_200_70_50.5;
+KOSIS,주택미분양,116,주택분양보증현황,DT_MLTM_810,주택도시기금및주택분양보증현황,국토교통부,,1995,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_10.2;
+KOSIS,주택미분양,116,주택건설 분양실적(공동주택),DT_MLTM_5557,주택건설실적통계,국토교통부,,2013,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_9.2;I1_9_004.3;
+KOSIS,주택미분양,116,미분양현황_종합,DT_MLTM_2086,미분양주택현황보고,국토교통부,,2001,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_2.2;
+KOSIS,주택미분양,101,미분양주택현황(시도/시/군/구),DT_1YL202004E,미분양주택현황보고,국토교통부,,2020,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_03_01&vwcd=MT_GTITLE01&parmTabId=M_01_01&parentId=107.1;
+KOSIS,주택미분양,116,공사완료후 미분양현황,DT_MLTM_5328,미분양주택현황보고,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_2.2;
+KOSIS,주택미분양,116,시·군·구별 미분양현황,DT_MLTM_2082,미분양주택현황보고,국토교통부,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_2.2;
+KOSIS,주택미분양,414,지역별 신규 분양세대수,DT_41401N_007,민간아파트분양시장동향,주택도시보증공사,,2015,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_3.2;
+KOSIS,주택미분양,116,규모별 미분양현황,DT_MLTM_2080,미분양주택현황보고,국토교통부,,2007,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_2.2;
+KOSIS,주택미분양,414,보증발급기준 분양보증세대수,DT_414002_003,주택보증통계,주택도시보증공사,,2018,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_12.2;
+KOSIS,주택미분양,116,주택도시기금 조성현황,DT_MLTM_814,주택도시기금및주택분양보증현황,국토교통부,,1997,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_10.2;
+KOSIS,주택미분양,116,주택도시기금 운용현황,DT_MLTM_5550,주택도시기금및주택분양보증현황,국토교통부,,1997,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_10.2;
+KOSIS,주택미분양,116,주택도시기금 대출실적,DT_MLTM_806,주택도시기금및주택분양보증현황,국토교통부,,2014,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_10.2;
+KOSIS,주택미분양,414,보증잔액기준 분양보증세대수,DT_414002_004,주택보증통계,주택도시보증공사,,2018,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_12.2;
+KOSIS,주택미분양,116,국민주택채권발행현황,DT_MLTM_808,주택도시기금및주택분양보증현황,국토교통부,,1995,2025,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=I1.1;I1_10.2;
+KOSIS,폐기물지수,101,서비스업생산 증감률(시도),DT_1YL15010,e-지방지표,국가데이터처,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_03_01&vwcd=MT_GTITLE01&parmTabId=M_01_01&parentId=109.1;
+KOSIS,폐기물지수,301,생산자물가지수(품목별),DT_404Y016,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,폐기물지수,301,생산자물가지수(기본분류),DT_404Y014,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,폐기물지수,344,노동생산성지수(산업생산기준),DT_344N_1D8A_AA,노동생산성지수,한국생산성본부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=D.1;D_11.2;B27_A01.3;
+KOSIS,폐기물지수,344,노동생산성지수(부가가치기준),DT_344N_1D8B_BB,노동생산성지수,한국생산성본부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=D.1;D_11.2;B27_A02.3;
+KOSIS,폐기물지수,301,"업종별 기업경기실사지수, 2009.9~(전망)",DT_512Y008,기업경기조사,한국은행,,2009,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J1.1;J1_301018.2;J1_301018_003.3;
+KOSIS,폐기물지수,301,"업종별 기업경기실사지수, 2009.8~(실적)",DT_512Y007,기업경기조사,한국은행,,2009,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J1.1;J1_301018.2;J1_301018_003.3;
+KOSIS,폐기물지수,101,산업별 서비스업생산지수(2020=100.0),DT_1KC2020,서비스업동향조사,국가데이터처,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_7.2;JH.3;
+KOSIS,폐기물지수,101,시도별 서비스업생산지수(2020=100.0),DT_1KC2023,서비스업동향조사,국가데이터처,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_7.2;JH.3;
+KOSIS,폐기물지수,101,"경제활동별 생산자본스톡(실질, 연말기준)",DT_104Y278,국민대차대조표,국가데이터처,,1970,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=Q.1;101_920013.2;101_920013_002.3;101_920013_002_008.4;
+KOSIS,폐기물지수,101,산업별 직원 수(ISIC Rev. 4),DT_2OEEM3016,OECD,국가데이터처,,1960,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_002.3;R_SUB_OTITLE_OTIT_OECDTIT_EM20.4;
+KOSIS,폐기물지수,101,산업별 직원 수(ISIC Rev. 4),DT_2OEEM3016,OECD,국가데이터처,,1960,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_002.3;R_SUB_OTITLE_OTIT_OECDTIT_EM30.4;
+KOSIS,폐기물지수,101,산업별 지위별 고용(ALFS),DT_2OEEM3006,OECD,국가데이터처,,1960,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_002.3;R_SUB_OTITLE_OTIT_OECDTIT_EM20.4;
+KOSIS,폐기물지수,101,산업별 지위별 고용(ALFS),DT_2OEEM3006,OECD,국가데이터처,,1960,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_002.3;R_SUB_OTITLE_OTIT_OECDTIT_EM30.4;
+KOSIS,폐기물지수,101,산업별 고용(ISIC Rev. 4),DT_2OEEM3007,OECD,국가데이터처,,1960,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_002.3;R_SUB_OTITLE_OTIT_OECDTIT_EM30.4;
+KOSIS,폐기물지수,301,생산자물가지수(품목별),DT_404Y016,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,폐기물지수,301,생산자물가지수(기본분류),DT_404Y014,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,폐기물지수,344,노동생산성지수(산업생산기준),DT_344N_1D8A_AA,노동생산성지수,한국생산성본부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=D.1;D_11.2;B27_A01.3;
+KOSIS,폐기물지수,344,노동생산성지수(부가가치기준),DT_344N_1D8B_BB,노동생산성지수,한국생산성본부,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=D.1;D_11.2;B27_A02.3;
+KOSIS,폐기물지수,101,서비스업생산 증감률(시도),DT_1YL15010,e-지방지표,국가데이터처,,2011,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_03_01&vwcd=MT_GTITLE01&parmTabId=M_01_01&parentId=109.1;
+KOSIS,폐기물지수,301,"업종별 기업경기실사지수, 2009.9~(전망)",DT_512Y008,기업경기조사,한국은행,,2009,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J1.1;J1_301018.2;J1_301018_003.3;
+KOSIS,폐기물지수,301,"업종별 기업경기실사지수, 2009.8~(실적)",DT_512Y007,기업경기조사,한국은행,,2009,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=J1.1;J1_301018.2;J1_301018_003.3;
+KOSIS,폐기물지수,101,시도별 서비스업생산지수(2020=100.0),DT_1KC2023,서비스업동향조사,국가데이터처,,2010,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_7.2;JH.3;
+KOSIS,폐기물지수,101,산업별 서비스업생산지수(2020=100.0),DT_1KC2020,서비스업동향조사,국가데이터처,,2000,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_7.2;JH.3;
+KOSIS,폐기물지수,101,"경제활동별 생산자본스톡(실질, 연말기준)",DT_104Y278,국민대차대조표,국가데이터처,,1970,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=Q.1;101_920013.2;101_920013_002.3;101_920013_002_008.4;
+KOSIS,폐기물지수,712,군산시 서비스업동향조사,DT_71204N_001,군산시 서비스업 동향조사,전북특별자치도 군산시,,2009,2019,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_04_03&vwcd=MT_STOP_TITLE&parmTabId=M_01_01&parentId=214A_712_215A_712_71204.1;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),301,생산자물가지수(품목별),DT_404Y016,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,품목별 광공업 생산·출하·재고·내수·수출량,DT_1F02012,광업제조업동향조사,국가데이터처,,1995,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_4.2;101_G131.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,명절과조업효과조정 광공업생산지수(2020=100),DT_1F02061,광업제조업동향조사,국가데이터처,,1990,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_4.2;101_G131.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),301,생산자물가지수(특수분류),DT_404Y015,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),301,생산자물가지수(기본분류),DT_404Y014,생산자물가조사,한국은행,,1965,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=P2.1;P2_301002.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),114,농림업생산지수(2019~2021 평균=100),DT_114_2014_S0003,농림업생산지수,농림축산식품부,,1965,2024,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=K1.1;K1_11.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,물가,DT_2FAIA,OECD,국가데이터처,,1960,2023,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_02_01&vwcd=MT_RTITLE&parmTabId=M_01_01&parentId=R_SUB_OTITLE.1;R_SUB_OTITLE_OTIT_OECDTIT.2;R_SUB_OTITLE_OTIT_OECDTIT_001.3;OTIT_MEITIT.4;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(불변금액),DT_1F48005,기계수주동향조사,국가데이터처,,1996,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(불변금액),DT_1F47005,기계수주동향조사,국가데이터처,,1996,2020,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;L_7_001.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),115,소재부품산업별 생산통계지수,DT_115012_B001,소재·부품·장비산업동향조사,산업통상부,,2015,2020,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_11.2;115_11512_02.3;115_11512_02_002.4;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),115,부품소재생산통계지수,DT_DBH_PMSDJISU,소재·부품·장비산업동향조사,산업통상부,,2002,2008,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_11.2;115_11512_03.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),110,대전광역시,TX_11006_A732,지방세외수입징수실적,행정안전부,,1997,1999,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_17.2;110_11006_019.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),110,부산광역시,TX_11006_A712,지방세외수입징수실적,행정안전부,,1997,1999,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_17.2;110_11006_019.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),110,대구광역시,TX_11006_A717,지방세외수입징수실적,행정안전부,,1997,1999,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_17.2;110_11006_019.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),110,인천광역시,TX_11006_A722,지방세외수입징수실적,행정안전부,,1997,1999,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_17.2;110_11006_019.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(경상금액),DT_1F47,기계수주동향조사,국가데이터처,,1996,2020,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;L_7_001.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(불변금액),DT_1F47005,기계수주동향조사,국가데이터처,,1996,2020,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;L_7_001.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,"수요자별 기계수주(불변금액, 계절조정)",DT_1F47006,기계수주동향조사,국가데이터처,,1996,2020,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;L_7_001.3;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(경상금액),DT_1F48,기계수주동향조사,국가데이터처,,1996,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;
+KOSIS,PHC파일지수/인조대리석지수(광공업 품목),101,수요자/기종별 기계수주(불변금액),DT_1F48005,기계수주동향조사,국가데이터처,,1996,2026,https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=L.1;L_7.2;
