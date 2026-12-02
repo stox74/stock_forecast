@@ -1,5 +1,28 @@
 """
-한국은행 ECOS 경제지표 수집기 (v4, 2026-10-16)
+한국은행 ECOS 경제지표 수집기 (v8, 2026-12-02)
+
+v8: 추가 코드표를 파일 이름으로 자동 선택
+  - 같은 폴더(또는 DATA)의 ecos_construction_codes_v*.py 중 버전이 가장 높은 것 하나를 읽음
+    (코드표만 바뀌면 수집기는 그대로 두고 코드표 파일만 새 버전으로 넣으면 됨)
+
+v7: ecos_construction_codes_v3 사용, 이름으로 품목 찾기 개선
+  - stat_search: 통계표 여러 개를 차례로 찾고, 찾은 통계표로 stat_code 를 바꿈
+  - exact: True 면 이름이 정확히 같은 항목만 (도료 전체처럼 '우레탄도료' 가 잡히면 안 되는 경우)
+  - 못 찾으면 그 통계표의 월 항목 이름을 최대 40개 보여줌 (코드표 고칠 때 참고)
+  - --items 통계표코드 : 그 통계표의 항목(코드, 이름, 주기)을 모두 출력하고 종료
+
+v6: ecos_construction_codes_v2 사용 (페인트 전체·이산화티타늄 생산자물가 추가)
+  - 이름으로 품목 코드를 찾을 때(item_search) 정확히 같은 이름 > 이름으로 시작 > 포함 순서로 고름
+    (v5 는 이름이 포함된 첫 후보를 골라서 '도료' 로 찾으면 '에폭시도료' 가 걸릴 수 있었음)
+  - item_search 의 이름 목록은 앞쪽이 우선
+  - ecos_construction_codes_v1 만 있어도 동작 (v2 가 없으면 v1 을 읽음)
+
+v5: 지표상회 업종별 추가 코드표 합치기
+  - 같은 폴더(또는 DATA)에 ecos_construction_codes_v1.py 가 있으면 CONSTRUCTION_MAP 을 ECOS_INDEX_MAP 에 합침
+    (생산자물가 건자재 12종, M2 말잔, 주택담보대출)
+  - 코드표 항목에 items 대신 item_search(이름 목록)가 있으면 ECOS StatisticItemList 로 월 주기 품목 코드를 찾음
+  - --only 건설  : category 가 '건설','통화','주택금융' 인 지표만 수집 (추가분만 빠르게 받을 때)
+  - --resolve    : item_search 결과만 출력하고 종료
 
 v4: 빈 테이블(이관 직후)에서 값 비교 오류 수정 (Value 를 숫자형으로 강제)
 
@@ -17,11 +40,12 @@ v1(노트북 BOK_Data_API_Final) 대비 변경
   6. 이름이 바뀐 지표(은행대출금_* -> 은행대출연체율_*)의 옛 행은 이관 단계에서 정리
 
 사용
-  python bok_econ_downloader_v4.py --dry-run      # 수집만 하고 CSV 로 저장 (DB 쓰기 없음)
-  python bok_econ_downloader_v4.py --migrate      # 최초 1회: 기존 테이블 백업 후 새 구조로 생성 + 적재
-  python bok_econ_downloader_v4.py                # 정기 실행: 갱신 저장 + 이력
+  python bok_econ_downloader_v8.py --resolve            # 이름으로 찾는 품목 코드 확인 (주택담보대출, 도료, 이산화티타늄)
+  python bok_econ_downloader_v8.py --only 건설 --dry-run # 건설 추가분만 받아 CSV 확인
+  python bok_econ_downloader_v8.py --only 건설           # 건설 추가분만 DB 적재
+  python bok_econ_downloader_v8.py                       # 정기 실행: 기존 지표 + 추가분 전체
 
-같은 폴더에 bok_client.py, economy_index_codes_v2.py 가 있어야 한다. 코드에 이모지 없음.
+같은 폴더에 bok_client.py, economy_index_codes_v2.py (그리고 ecos_construction_codes_v*.py 중 최신) 가 있어야 한다. 코드에 이모지 없음.
 """
 from __future__ import annotations
 
@@ -41,6 +65,119 @@ if HERE not in sys.path:
 
 from bok_client import BOKClient  # noqa: E402
 import economy_index_codes_v2 as codes  # noqa: E402
+
+EXTRA_CODE_PREFIXES = ["ecos_construction_codes"]   # 업종별 추가 코드표: 접두어별로 가장 높은 버전 하나
+
+
+def latest_code_modules() -> list:
+    """접두어별로 HERE 와 DATA 폴더에서 {접두어}_v{N}.py 중 N 이 가장 큰 모듈 이름."""
+    import glob
+    import re as _re
+    _add_data_parent_to_path()
+    dirs = [HERE] + [os.path.join(p, "DATA") for p in sys.path if os.path.isdir(os.path.join(p, "DATA"))]
+    out = []
+    for prefix in EXTRA_CODE_PREFIXES:
+        best = None
+        for d in dirs:
+            for f in glob.glob(os.path.join(d, f"{prefix}_v*.py")):
+                m = _re.search(rf"{prefix}_v(\d+)\.py$", os.path.basename(f))
+                if m and (best is None or int(m.group(1)) > best[0]):
+                    best = (int(m.group(1)), f"{prefix}_v{m.group(1)}")
+        if best:
+            out.append([best[1]])
+    return out
+
+
+def merge_extra_codes() -> List[str]:
+    """추가 코드표를 ECOS_INDEX_MAP 에 합친다. 이미 같은 이름이 있으면 기존 것을 유지."""
+    _add_data_parent_to_path()
+    added = []
+    for group in latest_code_modules():
+        mod = None
+        for mod_name in (group if isinstance(group, list) else [group]):
+            for name in (mod_name, f"DATA.{mod_name}"):
+                try:
+                    mod = __import__(name, fromlist=["*"])
+                    break
+                except ImportError:
+                    continue
+            if mod is not None:
+                print(f"추가 코드표: {mod.__name__}")
+                break
+        if mod is None:
+            continue
+        for attr in dir(mod):
+            if attr.endswith("_MAP") and isinstance(getattr(mod, attr), dict):
+                for k, v in getattr(mod, attr).items():
+                    if k not in codes.ECOS_INDEX_MAP:
+                        codes.ECOS_INDEX_MAP[k] = v
+                        added.append(k)
+    return added
+
+
+def fetch_item_list(api_key: str, stat_code: str) -> list:
+    import requests
+    url = f"https://ecos.bok.or.kr/api/StatisticItemList/{api_key}/json/kr/1/5000/{stat_code}"
+    return requests.get(url, timeout=60).json().get("StatisticItemList", {}).get("row", [])
+
+
+def match_items(rows: list, names: list, exact: bool = False) -> list:
+    """월 주기 항목 중 이름 순서 우선, 같은 이름 > 시작 > 포함 순서. exact 면 같은 이름만."""
+    monthly = [r for r in rows if r.get("CYCLE") == "M"]
+    tests = [lambda n, w: n == w] if exact else [lambda n, w: n == w, lambda n, w: n.startswith(w), lambda n, w: w in n]
+    cand = []
+    for w in names:
+        nw = w.replace(" ", "")
+        for test in tests:
+            for r in monthly:
+                n = str(r.get("ITEM_NAME")).replace(" ", "")
+                if test(n, nw) and r not in cand:
+                    cand.append(r)
+    return cand
+
+
+def resolve_item_codes(api_key: str, verbose: bool = True) -> None:
+    """item_search 만 있는 항목의 품목 코드를 ECOS StatisticItemList 에서 이름으로 찾는다 (월 주기)."""
+    for name, info in codes.ECOS_INDEX_MAP.items():
+        if info.get("items") or not info.get("item_search"):
+            continue
+        stats = info.get("stat_search") or [info["stat_code"]]
+        found, tried = None, []
+        for sc in stats:
+            try:
+                rows = fetch_item_list(api_key, sc)
+            except Exception as e:
+                tried.append((sc, [], f"{type(e).__name__}"))
+                continue
+            cand = match_items(rows, info["item_search"], bool(info.get("exact")))
+            tried.append((sc, rows, ""))
+            if cand:
+                found = (sc, cand)
+                break
+        if found:
+            sc, cand = found
+            if verbose:
+                print(f"  [코드찾기] {name}: {sc} 에서 후보 {len(cand)}개 (첫 줄 선택)")
+                for r in cand[:8]:
+                    print(f"      {r.get('GRP_NAME')} | {r.get('ITEM_CODE')} | {r.get('ITEM_NAME')} | {r.get('START_TIME')}~{r.get('END_TIME')}")
+            info["stat_code"] = sc
+            info["items"] = [cand[0]["ITEM_CODE"]]
+            info["detail"] = (info.get("detail", "") + f" | 자동선택 {sc} {cand[0]['ITEM_NAME']}({cand[0]['ITEM_CODE']})").strip(" |")
+        else:
+            info["items"] = []
+            print(f"  [코드찾기] {name}: 후보 없음 (찾은 이름 {info['item_search']}, 통계표 {stats}) -> 이번 실행에서 제외")
+            for sc, rows, err in tried:
+                monthly = [r for r in rows if r.get("CYCLE") == "M"]
+                names = sorted({str(r.get("ITEM_NAME")) for r in monthly})
+                print(f"      {sc}: 월 항목 {len(names)}개{(' (' + err + ')') if err else ''}  " + ", ".join(names[:40])
+                      + (" ..." if len(names) > 40 else ""))
+
+
+def list_items(api_key: str, stat_code: str) -> None:
+    rows = fetch_item_list(api_key, stat_code)
+    print(f"{stat_code}: 항목 {len(rows)}개")
+    for r in rows:
+        print(f"  {r.get('CYCLE')} | {r.get('GRP_NAME')} | {r.get('ITEM_CODE')} | {r.get('ITEM_NAME')} | {r.get('START_TIME')}~{r.get('END_TIME')}")
 
 TABLE = "bok_economic_indicators"
 VINTAGE = "bok_economic_indicators_vintage"
@@ -118,12 +255,17 @@ def splice(segments: List[pd.Series], labels: List[str]) -> (pd.Series, str):
     return base, "연결: " + " <- ".join(used)
 
 
-def collect(start: str = DEFAULT_START, end: Optional[str] = None) -> pd.DataFrame:
+def collect(start: str = DEFAULT_START, end: Optional[str] = None, only: Optional[List[str]] = None) -> pd.DataFrame:
     end = end or current_yyyymm()
     client = BOKClient(api_key=get_api_key())
     frames = []
     fails = []
     for name, info in codes.ECOS_INDEX_MAP.items():
+        if only and info.get("category") not in only:
+            continue
+        if info.get("item_search") and not info.get("items"):
+            fails.append(f"{name}: 품목 코드 없음 (item_search 실패)")
+            continue
         detail = info.get("detail", "")
         try:
             if info.get("segments"):
@@ -292,14 +434,30 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true", help="DB 쓰기 없이 CSV 저장")
     ap.add_argument("--migrate", action="store_true", help="최초 1회: 기존 테이블 백업 후 새 구조 생성")
     ap.add_argument("--start", default=DEFAULT_START)
+    ap.add_argument("--only", default=None, help="'건설' 이면 건설·통화·주택금융 추가분만. 쉼표로 category 직접 지정 가능")
+    ap.add_argument("--resolve", action="store_true", help="item_search 결과만 출력하고 종료")
+    ap.add_argument("--items", default=None, help="통계표 코드 (예: 151Y005) 의 항목 목록만 출력하고 종료")
     args = ap.parse_args()
 
-    print(f"수집 기간: {args.start} ~ {current_yyyymm()}")
-    df = collect(start=args.start)
+    if args.items:
+        list_items(get_api_key(), args.items)
+        return
+    added = merge_extra_codes()
+    if added:
+        print(f"추가 코드표 {len(added)}개 합침: {', '.join(added)}")
+    resolve_item_codes(get_api_key())
+    if args.resolve:
+        return
+    only = None
+    if args.only:
+        only = ["건설", "통화", "주택금융"] if args.only == "건설" else [x.strip() for x in args.only.split(",")]
+
+    print(f"수집 기간: {args.start} ~ {current_yyyymm()}" + (f" | 범주 {only}" if only else ""))
+    df = collect(start=args.start, only=only)
     report(df)
 
     if args.dry_run:
-        out = os.path.join(HERE, f"bok_econ_v4_dryrun_{date.today():%Y%m%d}.csv")
+        out = os.path.join(HERE, f"bok_econ_v8_dryrun_{date.today():%Y%m%d}.csv")
         df.to_csv(out, index=False, encoding="utf-8-sig")
         print(f"\n[dry-run] DB 쓰기 없음. CSV: {out}")
         return
