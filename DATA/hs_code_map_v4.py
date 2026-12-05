@@ -1,11 +1,25 @@
-# HS Code 딕셔너리 (2026년 기준) - v2
+# HS Code 딕셔너리 (2026년 기준) - v4
 #
-# v2 변경 (2026-10-01): 기업-HS 매핑 점검에서 누락이 확인된 코드 6개 추가 (모두 6자리 기준, 앞자리 0 보존)
-#   030341~030344 : 동원산업 냉동 참치류 (기존 DB 매핑에 30341~30344 로 앞자리 0이 빠져 있었음)
-#   0207          : 해마로푸드서비스 가금류 육 (기존 207). 4자리 호(號) 단위로 요청
-#   190490        : CJ제일제당 곡물 조제식품 (기존 19049, 소수점 입력으로 뒷자리 0 소실)
-#   390220(DL), 842951(현대건설기계)은 이미 올바른 형태로 들어 있음
+# v4 변경 (2026-12-05)
+#   1) 반도체 4자리 코드 2개 복구: 8486(반도체·디스플레이 제조장비), 8541(개별소자)
+#      목록에서 빠져 2025-07 이후 수집이 멈췄음 (semiconductor_indicator_builder 의 장비 수입·개별소자 지표가 비어 있던 원인).
+#      하위 6자리가 호 전체를 덮지 않으므로 4자리로 직접 요청한다
+#        8486: 목록에 848620/30/40/90 만 있고 848610(잉곳·웨이퍼 제조기) 없음
+#        8541: 목록에 854110/21/29/41/42/49/59 만 있고 854130·854143·854151·854160·854190 없음
+#   2) SEMICONDUCTOR_REQUIRED: 반도체 지표 엔진이 쓰는 코드 목록. 빠지면 import 때 바로 오류
+#
+# v3 변경 (2026-10-17)
+#   1) fdriver 2d 드라이버 4자리 코드 16개 추가 (목록에서 빠져 수집이 멈췄던 코드)
+#   2) build_collection_list(engine): 정적 목록 + DB 에서 실제로 쓰는 코드(드라이버·기업 매핑)를 합친 수집 목록.
+#      누가 새 코드를 드라이버로 쓰기 시작해도 이 파일을 고치지 않고 다음 수집부터 자동으로 들어간다.
+#   3) 정적 목록은 v2 그대로 유지 (030341~030344, 0207, 190490 등 앞자리 0 보존 문자열 키)
 #   ※ 키는 반드시 문자열('030341')로 둘 것. 숫자(30341)로 쓰면 앞자리 0이 사라짐
+#
+# v2 이전 변경 내역은 hs_code_map_v2.py 참고
+from __future__ import annotations
+
+import re
+from typing import Dict, List, Optional
 
 HS_CODE_MAP = {
     # ---- v2 추가 (앞자리 0 보존, 문자열 키) ----
@@ -558,16 +572,123 @@ HS_CODE_MAP = {
     '291612': '아크릴산의 에스테르',
     '850590': '기타(부분품을 포함한다)',
 }
+# ---- v3 추가 (2026-10-17): fdriver 2d 드라이버 4자리 코드. 목록에서 빠져 2025-07 / 2026-01 이후 수집이 멈췄던 코드 ----
+#      4자리는 하위 6자리 합으로 대신하지 않고 4자리로 직접 요청한다 (목록의 6자리가 호 전체를 덮지 않음)
+HS_CODE_MAP.update({
+    '2905': '비환식 알코올과 그 유도체',
+    '5407': '합성필라멘트사의 직물',
+    '7208': '철이나 비합금강의 평판압연제품(폭 600mm 이상, 열간압연)',
+    '7214': '철이나 비합금강의 그 밖의 봉',
+    '7305': '그 밖의 관(외경 406.4mm 초과, 철강제)',
+    '7407': '구리의 봉ㆍ형재',
+    '7604': '알루미늄의 봉ㆍ형재',
+    '8409': '제8407호나 제8408호 엔진의 부분품',
+    '8481': '탭ㆍ코크ㆍ밸브와 이와 유사한 물품',
+    '8517': '전화기와 그 밖의 송수신 기기',
+    '8525': '방송용 송신기기, 텔레비전 카메라ㆍ디지털 카메라ㆍ비디오카메라 레코더',
+    '8542': '전자집적회로',
+    '8544': '절연전선ㆍ케이블',
+    '8701': '트랙터',
+    '8703': '승용자동차와 그 밖의 차량',
+    '9405': '조명기구',
+})
 
-# HS Code 딕셔너리 (2026년 기준, 500개 품목)
-# HS_CODE_MAP = {
-#     '854232': '메모리',
-#     '847330': '제8471호에 해당하는 기계의 부분품과 부속품',
-#     # ... (기존 500개 데이터)
-# }
+# ---- v4 추가 (2026-12-05): 반도체 지표 엔진(semiconductor_indicator_builder DEFAULT_TRADE_SPECS)용 4자리 코드 ----
+HS_CODE_MAP.update({
+    '8486': '반도체ㆍ평판디스플레이 제조용 기계와 기기(부분품 포함)',
+    '8541': '다이오드ㆍ트랜지스터 등 반도체 디바이스, 발광다이오드, 압전결정소자',
+})
 
-# Unique HS Code 리스트
-hs_code_list: list = list(HS_CODE_MAP.keys())
+# 반도체 지표 엔진이 쓰는 코드. 정적 목록을 고치다가 빠뜨리지 않도록 import 때 점검
+SEMICONDUCTOR_REQUIRED = ['8542', '854232', '854231', '854239', '852351', '8541', '8486']
+_missing_required = [c for c in SEMICONDUCTOR_REQUIRED if c not in HS_CODE_MAP]
+if _missing_required:
+    raise ValueError(f"hs_code_map_v4: 반도체 지표용 필수 코드가 목록에 없습니다: {_missing_required}")
+
+
+# ---------------------------------------------------------------------------
+# 수요 코드: DB 에서 실제로 쓰는 HS 코드 (드라이버·기업 매핑)
+#   (테이블, HS 열 후보, 필터 SQL) - 테이블이 없거나 열이 없으면 건너뛴다
+# ---------------------------------------------------------------------------
+DEMAND_SOURCES = [
+    ("fd_driver_map_2d",                ["code"],               "status = 'driver'"),
+    ("kr_company_hs_map",               ["hs_code", "hs"],      None),
+    ("korea_company_region_hscode_map", ["hs_code"],            "is_active = 1"),
+]
+
+
+def normalize_hs(x) -> Optional[str]:
+    """숫자 HS 코드 정규화 (소수점·앞자리 0 소실 복원). 2/4/6/8/10자리만 허용, 그 외(bok:, kosis_idx: 등)는 None."""
+    if x is None:
+        return None
+    s = str(x).strip()
+    if re.fullmatch(r"\d+\.0+", s):
+        s = s.split(".")[0]
+    if not re.fullmatch(r"\d+", s):
+        return None
+    if len(s) % 2 == 1:
+        s = "0" + s
+    return s if len(s) in (2, 4, 6, 8, 10) else None
+
+
+def collect_demand_codes(engine, sources=None) -> Dict[str, set]:
+    """DB 수요 코드 -> {code: {출처 테이블}}. 8자리는 6자리로 줄인다 (API 요청 단위 아님)."""
+    from sqlalchemy import text, inspect
+    sources = DEMAND_SOURCES if sources is None else sources
+    insp = inspect(engine)
+    out: Dict[str, set] = {}
+    for table, cols, where in sources:
+        if not insp.has_table(table):
+            print(f"[수요 코드] {table}: 테이블 없음 (건너뜀)")
+            continue
+        names = [c["name"] for c in insp.get_columns(table)]
+        col = next((c for c in cols if c in names), None)
+        if col is None:
+            print(f"[수요 코드] {table}: HS 열 없음 {cols} (건너뜀)")
+            continue
+        q = f"SELECT DISTINCT `{col}` AS v FROM `{table}`" + (f" WHERE {where}" if where else "")
+        try:
+            with engine.connect() as conn:
+                vals = [r[0] for r in conn.execute(text(q))]
+        except Exception as e:
+            print(f"[수요 코드] {table}: 읽기 실패 {e} (건너뜀)")
+            continue
+        n = 0
+        for v in vals:
+            c = normalize_hs(v)
+            if c is None:
+                continue
+            if len(c) == 8:
+                c = c[:6]
+            out.setdefault(c, set()).add(table)
+            n += 1
+        print(f"[수요 코드] {table}.{col}: {n}개")
+    return out
+
+
+def build_collection_list(engine=None, use_demand: bool = True, allow_10digit: bool = False) -> List[dict]:
+    """수집 목록 = 정적 HS_CODE_MAP + (선택) DB 수요 코드.
+    반환: [{code, name, sources, in_static}] (code 오름차순)
+    allow_10digit=False 이면 10자리 수요 코드는 6자리로 줄여 넣는다 (API 10자리 지원 확인 전)."""
+    items: Dict[str, dict] = {}
+    for k, v in HS_CODE_MAP.items():
+        items[k] = {"code": k, "name": v, "sources": {"static"}, "in_static": True}
+    if use_demand and engine is not None:
+        for c, srcs in collect_demand_codes(engine).items():
+            if len(c) == 10 and not allow_10digit:
+                c = c[:6]
+                srcs = {s + "(10->6)" for s in srcs}
+            it = items.setdefault(c, {"code": c, "name": "(DB 수요 코드)", "sources": set(), "in_static": False})
+            it["sources"] |= set(srcs)
+    out = []
+    for c in sorted(items):
+        it = dict(items[c])
+        it["sources"] = ",".join(sorted(it["sources"]))
+        out.append(it)
+    return out
+
+
+hs_code_list = list(HS_CODE_MAP.keys())
 
 
 def validate_hs_code_map(m=None):
@@ -578,8 +699,7 @@ def validate_hs_code_map(m=None):
 
 
 if __name__ == '__main__':
-    print(f'Total unique HS codes: {len(hs_code_list)}')
+    print(f'정적 목록 HS 코드: {len(hs_code_list)}')
     print('형식 이상 키:', validate_hs_code_map() or '없음')
-    print('Sample (first 5):')
-    for code in hs_code_list[:5]:
-        print(f'  {code}: {HS_CODE_MAP[code]}')
+    from collections import Counter
+    print('자릿수 분포:', dict(Counter(len(k) for k in HS_CODE_MAP)))
