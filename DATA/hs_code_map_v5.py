@@ -1,4 +1,23 @@
-# HS Code 딕셔너리 (2026년 기준) - v3
+# HS Code 딕셔너리 (2026년 기준) - v5
+#
+# v5 변경 (2026-12-14)
+#   1) 화장품 코드 추가 (cosmetics_indicator_builder 가 쓰는 코드)
+#      - 10자리: 3304991000(기초화장용 제품류), 3304999000, 3307909000
+#        v4 에는 10자리 코드가 하나도 없어 V8 이 이 코드를 수집하지 않았음 -> 기초 수출이 2026-01 에서 끊김
+#        관세청 API 10자리 요청 지원 확인 (2026-12-14, 330499 probe: 하위 10자리 4개, 3304991000 단독 요청 정상)
+#      - 4/6자리: 3303(향수), 330430(매니큐어용), 330491(파우더) - 정적 목록·수요 코드 어디에도 없어 비어 있었음
+#      - 3304, 3305 는 지금까지 DB 수요 코드로만 들어왔음 -> 정적 목록에 고정
+#   2) COSMETICS_REQUIRED: 화장품 지표 엔진이 쓰는 코드. 빠지면 import 때 바로 오류
+#   3) build_collection_list: 정적 목록의 10자리 코드는 항상 10자리로 유지.
+#      allow_10digit 은 'DB 수요 코드' 의 10자리를 10자리로 둘지만 정한다 (기본 False = 6자리로 줄임)
+#
+# v4 변경 (2026-12-05)
+#   1) 반도체 4자리 코드 2개 복구: 8486(반도체·디스플레이 제조장비), 8541(개별소자)
+#      목록에서 빠져 2025-07 이후 수집이 멈췄음 (semiconductor_indicator_builder 의 장비 수입·개별소자 지표가 비어 있던 원인).
+#      하위 6자리가 호 전체를 덮지 않으므로 4자리로 직접 요청한다
+#        8486: 목록에 848620/30/40/90 만 있고 848610(잉곳·웨이퍼 제조기) 없음
+#        8541: 목록에 854110/21/29/41/42/49/59 만 있고 854130·854143·854151·854160·854190 없음
+#   2) SEMICONDUCTOR_REQUIRED: 반도체 지표 엔진이 쓰는 코드 목록. 빠지면 import 때 바로 오류
 #
 # v3 변경 (2026-10-17)
 #   1) fdriver 2d 드라이버 4자리 코드 16개 추가 (목록에서 빠져 수집이 멈췄던 코드)
@@ -585,6 +604,37 @@ HS_CODE_MAP.update({
     '9405': '조명기구',
 })
 
+# ---- v4 추가 (2026-12-05): 반도체 지표 엔진(semiconductor_indicator_builder DEFAULT_TRADE_SPECS)용 4자리 코드 ----
+HS_CODE_MAP.update({
+    '8486': '반도체ㆍ평판디스플레이 제조용 기계와 기기(부분품 포함)',
+    '8541': '다이오드ㆍ트랜지스터 등 반도체 디바이스, 발광다이오드, 압전결정소자',
+})
+
+# ---- v5 추가 (2026-12-14): 화장품 지표 엔진(cosmetics_indicator_builder)용 ----
+#      10자리 이름은 관세청 응답 statKor 기준. 3304999000, 3307909000 은 probe 응답으로 이름 확인 권장
+HS_CODE_MAP.update({
+    '3303': '향수와 화장수',
+    '3304': '미용이나 메이크업용 제품류와 기초화장용 제품류',
+    '3305': '두발용 조제품',
+    '330430': '매니큐어용이나 페디큐어용 제품류',
+    '330491': '파우더(압축한 것인지에 상관없다)',
+    '3304991000': '기초화장용 제품류',
+    '3304999000': '3304.99 중 기타',
+    '3307909000': '3307.90 중 기타',
+})
+
+COSMETICS_REQUIRED = ['3304', '3305', '3303', '330410', '330420', '330430', '330491', '330499',
+                      '330790', '3304991000', '3304999000', '3307909000']
+_missing_cos = [c for c in COSMETICS_REQUIRED if c not in HS_CODE_MAP]
+if _missing_cos:
+    raise ValueError(f"hs_code_map_v5: 화장품 지표용 필수 코드가 목록에 없습니다: {_missing_cos}")
+
+# 반도체 지표 엔진이 쓰는 코드. 정적 목록을 고치다가 빠뜨리지 않도록 import 때 점검
+SEMICONDUCTOR_REQUIRED = ['8542', '854232', '854231', '854239', '852351', '8541', '8486']
+_missing_required = [c for c in SEMICONDUCTOR_REQUIRED if c not in HS_CODE_MAP]
+if _missing_required:
+    raise ValueError(f"hs_code_map_v5: 반도체 지표용 필수 코드가 목록에 없습니다: {_missing_required}")
+
 
 # ---------------------------------------------------------------------------
 # 수요 코드: DB 에서 실제로 쓰는 HS 코드 (드라이버·기업 매핑)
@@ -649,7 +699,8 @@ def collect_demand_codes(engine, sources=None) -> Dict[str, set]:
 def build_collection_list(engine=None, use_demand: bool = True, allow_10digit: bool = False) -> List[dict]:
     """수집 목록 = 정적 HS_CODE_MAP + (선택) DB 수요 코드.
     반환: [{code, name, sources, in_static}] (code 오름차순)
-    allow_10digit=False 이면 10자리 수요 코드는 6자리로 줄여 넣는다 (API 10자리 지원 확인 전)."""
+    정적 목록(HS_CODE_MAP)의 10자리 코드는 항상 10자리 그대로 둔다 (수집기 ALLOW_10DIGIT=True 필요).
+    allow_10digit=False 이면 DB 수요 코드 중 10자리만 6자리로 줄여 넣는다 (기존 동작 유지)."""
     items: Dict[str, dict] = {}
     for k, v in HS_CODE_MAP.items():
         items[k] = {"code": k, "name": v, "sources": {"static"}, "in_static": True}
@@ -680,6 +731,7 @@ def validate_hs_code_map(m=None):
 
 if __name__ == '__main__':
     print(f'정적 목록 HS 코드: {len(hs_code_list)}')
+    print('10자리:', [k for k in HS_CODE_MAP if len(k) == 10])
     print('형식 이상 키:', validate_hs_code_map() or '없음')
     from collections import Counter
     print('자릿수 분포:', dict(Counter(len(k) for k in HS_CODE_MAP)))
