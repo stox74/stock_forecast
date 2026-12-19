@@ -81,5 +81,14 @@
   "method": "POST",
   "hidden": {},
   "fmt": "%Y-%m-%d"
+ },
+ "timeseries/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
  }
 }
