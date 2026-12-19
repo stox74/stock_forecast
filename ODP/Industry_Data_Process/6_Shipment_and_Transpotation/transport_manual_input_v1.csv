@@ -1,0 +1,20 @@
+period_end,source,series,value,unit,note
+,국가물류통합정보센터,택배물동량,,백만박스,연간 값. 날짜는 그 해 12-31
+,CJ대한통운 IR 또는 증권사 리포트,CJ대한통운_택배물량,,백만박스,분기 값. 날짜는 분기말 (예 2026-09-30)
+,CJ대한통운 IR 또는 증권사 리포트,CJ대한통운_택배단가,,원/박스,분기 평균 단가. 날짜는 분기말
+,해운 리포트 운임표 (Baltic),C3_철광석운임,,USD/t,투바랑-칭다오. 주간 값이면 그 주 날짜 (엔진이 월평균)
+,해운 리포트 운임표 (Baltic),C5_철광석운임,,USD/t,서호주-칭다오
+,해운 리포트 (상하이해운거래소),SCFI,,pt,크롤러 시작 전 과거 주간 종합지수 (금요일 날짜)
+,해운 리포트 (상하이해운거래소),SCFI_USWC,,USD/FEU,SCFI 미주 서안 주간
+,해운 리포트 (상하이해운거래소),SCFI_USEC,,USD/FEU,SCFI 미주 동안 주간
+,조선 리포트 (Clarksons),클락슨_신조선가지수,,pt,월말 값
+,조선 리포트 (Clarksons),클락슨_중고선가지수,,pt,월말 값
+,조선 리포트 (Clarksons),신조선가_LNG174K,,USD mn,LNG선 174k cbm
+,조선 리포트 (Clarksons),신조선가_컨테이너22K,,USD mn,컨테이너선 22~24k TEU
+,조선 리포트 (Clarksons),신조선가_VLGC,,USD mn,LPG선 91k cbm
+,철강·조선 리포트,조선용후판_협상가,,천원/t,반기 협상 타결가. 적용 반기 말일 (예 2026-06-30)
+,철강 리포트 (스틸데일리 인용),후판_유통가,,천원/t,국내 유통 가격. 주간이면 그 주 날짜
+,가스·해운 리포트 (Spark),LNG운임_대서양,,USD/day,Spark30S
+,가스·해운 리포트 (Spark),LNG운임_태평양,,USD/day,Spark25S
+,해운 리포트 (Baltic·Clarksons),VLCC_TCE,,USD/day,중동-중국 TD3C 기준 TCE
+,해운 리포트 (Baltic),VLGC_BLPG1,,USD/t,중동-일본 BLPG1

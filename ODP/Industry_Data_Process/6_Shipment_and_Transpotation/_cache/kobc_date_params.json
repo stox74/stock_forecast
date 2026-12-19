@@ -1,0 +1,85 @@
+{
+ "kdci/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {
+   "page": "1"
+  },
+  "fmt": "%Y-%m-%d"
+ },
+ "cape/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "panamax/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "supramax/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "handy/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "sln/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "stn/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "slo/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ },
+ "sts/gridList.do": {
+  "pair": [
+   "sDay",
+   "eDay"
+  ],
+  "method": "POST",
+  "hidden": {},
+  "fmt": "%Y-%m-%d"
+ }
+}
