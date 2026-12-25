@@ -1,6 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-auto_sales_collector_v2.py -- 자동차·전기차 원자료 수집기 (v2, 2026-12-19)
+auto_sales_collector_v3.py -- 자동차·전기차 원자료 수집기 (v3, 2026-12-19)
+
+v3 변경 (실사이트 --probe 결과 반영)
+  - 동방재부 산업지수에 중국 자동차 지표가 없음 (97개 중 자동 선택 0) -> 기본 수집원에서 빼고 승련회(CPCA) 공개 차트 추가
+      중국 승용차·신에너지차·SUV/MPV/세단의 생산·도매·소매·수출(만대), BEV/PHEV·국가계열(한국계 포함) 비중
+      올해·작년 두 해만 공개 -> 매달 실행해 쌓는다 (2025-01 부터)
+  - 뉴스룸 기아 차종 이름의 조사 '로'('스포티지로') 제거. 2024년 이전 기사는 슬러그 주소가 없음(410) -> 캐시에 기록해 다시 안 물음
 
 v2 변경 (현대차 IR Sales Data 실제 엑셀 5종 확인)
   - irxls 파서를 새로 씀: 제목 'Y2026 ...' 으로 종류·연도 판단, 구역(내수/수출, 공장, 차급) 머리글을 따라 내려가며 읽음
@@ -19,7 +25,8 @@ v2 변경 (현대차 IR Sales Data 실제 엑셀 5종 확인)
   news    현대차그룹 뉴스룸 월 판매 보도자료 (국문, 최근 슬러그 주소 hyundai-motor-company-{월}-{연}-sales, kia-...)
             현대차: 국내·해외, 세단·RV·제네시스·버스트럭 합계와 차종별 대수 / 기아: 국내·해외·특수, 승용·RV·상용 합계와 차종별
             -> SUV 내수 = 현대 RV + 제네시스 GV 계열, SUV 비중 (엔진에서 계산)
-  em      동방재부(Eastmoney) 데이터센터 RPT_INDUSTRY_INDEX 의 중국 자동차 지표 (중국자동차공업협회 재게시)
+  cpca    승련회(CPCA) 공개 차트: 중국 승용차·신에너지차·차급별 생산·도매·소매·수출, 국가계열 점유율 (올해·작년만 공개)
+  em      (기본 제외) 동방재부 RPT_INDUSTRY_INDEX 중국 자동차 지표 - 2026-12 probe 에서 해당 지표 없음
             자동차·신에너지차·승용차 판매·생산, 자동차 수출. 지표 코드는 이름으로 자동 탐지 (_cache/em_auto_ids.json)
             cfg['EM_AUTO_IDS'] = {'CN_NEV_SALES': 'EMI0....'} 로 직접 지정 가능
   irxls   현대차 IR 'Sales Data' 엑셀 5종 (국내공장 차종별, 해외 공장별, 미국·유럽 소매, 지역별 수출).
@@ -33,14 +40,14 @@ v2 변경 (현대차 IR Sales Data 실제 엑셀 5종 확인)
                irxls|kr|D|RV|SUB, irxls|plant|HMMA|TOTAL
 
 사용
-  python auto_sales_collector_v2.py                 # 전체 증분
-  python auto_sales_collector_v2.py --full          # IR 공시 번호 전체 다시 훑기 + 뉴스룸 NEWS_START 부터
-  python auto_sales_collector_v2.py --only news,em  # 일부만
-  python auto_sales_collector_v2.py --probe         # 사이트 구조 점검 (DB 에 쓰지 않음, _probe/ 에 원문 저장)
-  python auto_sales_collector_v2.py --db-url sqlite:///test.db --dry-run
+  python auto_sales_collector_v3.py                 # 전체 증분
+  python auto_sales_collector_v3.py --full          # IR 공시 번호 전체 다시 훑기 + 뉴스룸 NEWS_START 부터
+  python auto_sales_collector_v3.py --only news,em  # 일부만
+  python auto_sales_collector_v3.py --probe         # 사이트 구조 점검 (DB 에 쓰지 않음, _probe/ 에 원문 저장)
+  python auto_sales_collector_v3.py --db-url sqlite:///test.db --dry-run
 
 다른 코드에서
-  import auto_sales_collector_v2 as AC
+  import auto_sales_collector_v3 as AC
   df = AC.collect(engine, sources=["hmc_ir", "news"], write=True)
 
 현대차그룹 뉴스룸 기사는 자유 이용, 동방재부는 중국자동차공업협회 값 재게시 -> 내부 분석용.
@@ -70,7 +77,7 @@ T_INFO, T_DATA, T_VIN = "kr_auto_industry_info", "kr_auto_industry", "kr_auto_in
 REL_TOL = 1e-9
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
-SOURCES = ["hmc_ir", "news", "em", "irxls"]
+SOURCES = ["hmc_ir", "news", "cpca", "irxls"]   # em(동방재부)은 자동차 지표가 없어 기본에서 뺌 (2026-12 probe)
 REC_COLS = ["series_id", "period_end", "value"]
 INFO_COLS = ["series_id", "source", "code", "name", "grp", "unit", "freq", "url", "description"]
 MONTHS_EN = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
@@ -323,7 +330,7 @@ def collect_hmc_ir(sess: Session, log, cfg: dict, full: bool = False) -> Tuple[p
 # =============================================================================
 def _strip_particle(w: str) -> str:
     w = w.strip(" ,·:()[]\"'")
-    return re.sub(r"(은|는|이|가|와|과|도)$", "", w) if len(w) > 2 or re.search(r"[가-힣]{2,}(은|는)$", w) else w
+    return re.sub(r"(으로|로|은|는|이|가|와|과|도)$", "", w) if len(w) > 2 or re.search(r"[가-힣]{2,}(은|는)$", w) else w
 
 
 _STOP = {"총", "등", "국내", "해외", "시장", "시장서", "시장에서", "판매", "전년", "동월", "대비", "모델", "브랜드", "럭셔리",
@@ -534,6 +541,108 @@ def collect_em(sess: Session, log, cfg: dict, last: Dict[str, pd.Timestamp]) -> 
             recs.append(pd.DataFrame({"series_id": sid, "period_end": d["date"], "value": d["value"]}))
         log(f"  [em] {code} {nm}: {len(d)}행" + (f" ({d['date'].min():%Y-%m}~{d['date'].max():%Y-%m})" if len(d) else ""))
     return _cat(recs), pd.DataFrame(info, columns=INFO_COLS)
+
+
+# =============================================================================
+# 4-2. 승련회(CPCA, 중국승용차시장정보연석회) 공개 차트 (2026-12 probe 로 구조 확인)
+# =============================================================================
+#   http://data.cpcadata.com/api/chartlist?charttype=N  (JSON, 올해·작년 두 해만 -> 매달 돌려서 쌓는다)
+#   숫자 배열 4칸: 시장 표 = [생산, 도매, 소매, 수출] (만대), 비중 표 = [도매, 소매, 도매비중%, 소매비중%]
+#     1: 整体市场 [협의 승용차, 광의 승용차]       6: 신에너지 整体市场, BEV/PHEV 비중표, ICE/NEV 비중표
+#     3: MPV / SUV / 轿车 + 占比(비중표)            4: 국가계열(自主·德系·日系·美系·韩系 ...) 비중표
+CPCA_URL = "http://data.cpcadata.com/api/chartlist"
+CPCA_VAL4 = ["PROD", "WHOLESALE", "RETAIL", "EXPORT"]
+CPCA_SHR4 = ["WHOLESALE", "RETAIL", "WSHARE", "RSHARE"]
+CPCA_SEG = {"MPV": "MPV", "SUV": "SUV", "轿车": "SEDAN"}
+CPCA_ORIGIN = {"自主": "CHINA", "德系": "GERMAN", "日系": "JAPAN", "美系": "US", "韩系": "KOREA", "法系": "FRANCE",
+               "其他欧系": "OTHER_EU", "BEV": "BEV", "PHEV": "PHEV", "ICE": "ICE", "NEV": "NEV",
+               "MPV": "MPV", "SUV": "SUV", "轿车": "SEDAN"}
+CPCA_NAME = {"PV": "중국 승용차(협의)", "PV_BROAD": "중국 승용차(광의)", "NEV": "중국 신에너지 승용차", "SUV": "중국 SUV",
+             "MPV": "중국 MPV", "SEDAN": "중국 세단", "PROD": "생산", "WHOLESALE": "도매", "RETAIL": "소매", "EXPORT": "수출",
+             "WSHARE": "도매 비중", "RSHARE": "소매 비중", "CHINA": "자주(중국) 브랜드", "GERMAN": "독일계", "JAPAN": "일본계",
+             "US": "미국계", "KOREA": "한국계", "FRANCE": "프랑스계", "OTHER_EU": "기타 유럽계", "BEV": "BEV", "PHEV": "PHEV",
+             "ICE": "내연기관", "SHARE": ""}
+
+
+def _cpca_month(rec: dict, key: Optional[str] = None) -> Optional[pd.Timestamp]:
+    if key:                                   # '2026年' + month '3月'
+        y = re.match(r"(20\d\d)年$", key)
+        m = re.match(r"(\d{1,2})月", str(rec.get("month", "")))
+        return _month_end(pd.Timestamp(int(y.group(1)), int(m.group(1)), 1)) if y and m else None
+    m = re.match(r"(20\d\d)-(\d{1,2})月", str(rec.get("月份", "")))
+    return _month_end(pd.Timestamp(int(m.group(1)), int(m.group(2)), 1)) if m else None
+
+
+def parse_cpca(js, ct: int) -> List[dict]:
+    """한 charttype 응답 -> [{'series_id', 'period_end', 'value'}]."""
+    out = []
+    if not isinstance(js, list):
+        return out
+    for k, obj in enumerate(js):
+        cat = str(obj.get("category", "")).strip()
+        lst = obj.get("dataList") or []
+        if not lst or not isinstance(lst, list):
+            continue
+        if "月份" in lst[0]:                  # 비중표: 월별 x 여러 묶음
+            for rec in lst:
+                d = _cpca_month(rec)
+                if d is None:
+                    continue
+                for nm, arr in rec.items():
+                    if nm == "月份" or not isinstance(arr, list):
+                        continue
+                    code = CPCA_ORIGIN.get(nm, re.sub(r"\W", "", nm) or nm)
+                    for lab, v in zip(CPCA_SHR4, arr):
+                        if v is not None:
+                            out.append({"series_id": f"cpca|SHARE|{code}|{lab}", "period_end": d, "value": float(v)})
+            continue
+        if "month" not in lst[0]:             # 2번 (업체 순위) 등은 건너뜀
+            continue
+        if ct == 1:
+            base = "PV" if k == 0 else "PV_BROAD"
+        elif ct == 6:
+            base = "NEV"
+        elif cat in CPCA_SEG:
+            base = CPCA_SEG[cat]
+        else:
+            continue
+        for rec in lst:
+            for key, arr in rec.items():
+                if not re.match(r"20\d\d年$", key) or not isinstance(arr, list):
+                    continue
+                d = _cpca_month(rec, key)
+                if d is None:
+                    continue
+                for lab, v in zip(CPCA_VAL4, arr):
+                    if v is not None:
+                        out.append({"series_id": f"cpca|{base}|{lab}", "period_end": d, "value": float(v)})
+    return out
+
+
+def collect_cpca(sess: Session, log, cfg: dict) -> Tuple[pd.DataFrame, pd.DataFrame]:
+    rows = []
+    for ct in cfg.get("CPCA_CHARTS", [1, 3, 4, 6]):
+        try:
+            r = sess.get(CPCA_URL, {"charttype": str(ct)}, headers={"Referer": "http://data.cpcadata.com/"})
+            got = parse_cpca(r.json(), ct)
+            rows += got
+            log(f"  [cpca] charttype={ct}: {len(got)}값")
+        except Exception as e:  # noqa: BLE001
+            log(f"  [cpca] charttype={ct} 실패: {type(e).__name__}: {e}")
+    df = pd.DataFrame(rows, columns=REC_COLS)
+    if df.empty:
+        return df, pd.DataFrame(columns=INFO_COLS)
+    df = df.drop_duplicates(["series_id", "period_end"], keep="last")
+    info = []
+    for sid in df["series_id"].unique():
+        parts = sid.split("|")[1:]
+        nm = " ".join(CPCA_NAME.get(p, p) for p in parts if CPCA_NAME.get(p, p))
+        unit = "%" if sid.endswith("SHARE") else "만대"
+        info.append({"series_id": sid, "source": "cpca", "code": "|".join(parts), "name": ("중국 " + nm if parts[0] == "SHARE" and not nm.startswith("중국") else nm)[:150],
+                     "grp": "중국", "unit": unit, "freq": "M", "url": "http://data.cpcadata.com/",
+                     "description": "승련회(CPCA) 공개 차트 chartlist (올해·작년만 공개 -> 매달 쌓기)"})
+    log(f"  [cpca] 시리즈 {df['series_id'].nunique()}개, {len(df)}값 ({df['period_end'].min():%Y-%m}~{df['period_end'].max():%Y-%m})")
+    return df, pd.DataFrame(info, columns=INFO_COLS)
 
 
 # =============================================================================
@@ -896,6 +1005,8 @@ def collect(engine=None, sources: Optional[Sequence[str]] = None, write: bool = 
                 r, i = collect_news(sess, log, cfg, last, full=full)
             elif src == "em":
                 r, i = collect_em(sess, log, cfg, last)
+            elif src == "cpca":
+                r, i = collect_cpca(sess, log, cfg)
             elif src == "irxls":
                 r, i = collect_irxls(log, cfg)
             else:
@@ -976,7 +1087,11 @@ def probe(out_dir: Optional[Path] = None, log=print, cfg: Optional[dict] = None)
         try:
             r = sess.get("http://data.cpcadata.com/api/chartlist", {"charttype": str(ct)}, ok404=True, retries=0)
             (out_dir / f"cpca_chartlist_{ct}.json").write_text(r.text, encoding="utf-8")
-            log(f"[cpca] charttype={ct}: 응답 {r.status_code}, {len(r.text)}바이트")
+            try:
+                n = len(parse_cpca(r.json(), ct))
+            except Exception:  # noqa: BLE001
+                n = 0
+            log(f"[cpca] charttype={ct}: 응답 {r.status_code}, {len(r.text)}바이트, 읽은 값 {n}개")
         except Exception as e:  # noqa: BLE001
             log(f"[cpca] charttype={ct} 실패: {type(e).__name__}")
     log(f"\n원문 저장: {out_dir}  (값이 0개인 수집원은 이 폴더의 파일을 공유해 주세요)")
@@ -1004,8 +1119,8 @@ def get_engine(db_url: Optional[str] = None):
 
 if __name__ == "__main__":
     import argparse
-    ap = argparse.ArgumentParser(description="자동차 원자료 수집 v2 (현대차 IR·뉴스룸, 동방재부 중국, IR 엑셀)")
-    ap.add_argument("--only", default=None, help="hmc_ir,news,em,irxls 중 쉼표로")
+    ap = argparse.ArgumentParser(description="자동차 원자료 수집 v3 (현대차 IR·뉴스룸, 동방재부 중국, IR 엑셀)")
+    ap.add_argument("--only", default=None, help="hmc_ir,news,cpca,irxls,em 중 쉼표로")
     ap.add_argument("--full", action="store_true", help="IR 공시 번호 전체 다시 훑기 + 뉴스룸 처음부터")
     ap.add_argument("--probe", action="store_true", help="사이트 구조 점검 (DB 에 쓰지 않음)")
     ap.add_argument("--db-url", default=None)
