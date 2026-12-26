@@ -1,0 +1,7 @@
+period_end,source,series,value,unit,note
+# 아래는 예시 (줄 앞 # 은 읽지 않음). 월말 날짜로 적기. series 는 엔진 이름 그대로 (있으면 자동 수집 값보다 우선)
+# 2026-11-30,Eclat IR,Eclat_매출액,5120789,천NTD,MOPS·TWSE 가 안 될 때 IR 월매출
+# 2026-11-30,Makalot IR,makalot_매출액,2259082,천NTD,
+# 2026-11-30,Pou Chen IR,PouChen_매출액,24114270,천NTD,
+# 2026-11-30,통계청,의류_판매액,3166209,백만원,KOSIS 상품군별 판매액 (의복)
+# 2026-11-30,통계청,백화점_거래액,3455464,백만원,KOSIS 업태별 판매액 (백화점)

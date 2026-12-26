@@ -1,0 +1,368 @@
+﻿C1_OBJ_NM,DT,C1,PRD_SE,UNIT_NM_ENG,ITM_ID,TBL_ID,ITM_NM,TBL_NM,PRD_DE,LST_CHN_DE,C1_NM_ENG,C1_NM,UNIT_NM,ITM_NM_ENG,ORG_ID,C1_OBJ_NM_ENG
+세목별,45167790,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2011-11-22,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,49159805,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,52300144,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,8.8,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Sum,합계,%,Ratio,110,By Tax Item
+세목별,6.4,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Sum,합계,%,Ratio,110,By Tax Item
+세목별,599628,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,654684,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,728162,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,9.2,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,11.2,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,7551943,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,223428,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,261759,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,-97,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,17.2,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,8145446,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,9477507,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,-,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,16.4,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,6643871,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,6824895,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,13876535,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,2.7,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,103.3,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,1242195,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,0,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-27,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,2833959,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,3119511,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,6489650,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,10.1,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,108,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,55701,15110AD6AP,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Butchery tax,도축세,백만원,Local Tax,110,By Tax Item
+세목별,58080,15110AD6AP,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Butchery tax,도축세,백만원,Local Tax,110,By Tax Item
+세목별,5046,15110AD6AP,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Butchery tax,도축세,백만원,Local Tax,110,By Tax Item
+세목별,4.3,15110AD6AP,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Butchery tax,도축세,%,Ratio,110,By Tax Item
+세목별,-91.3,15110AD6AP,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Butchery tax,도축세,%,Ratio,110,By Tax Item
+세목별,73458,15110AD6AR,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2011-11-22,License tax,면허세,백만원,Local Tax,110,By Tax Item
+세목별,76212,15110AD6AR,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,License tax,면허세,백만원,Local Tax,110,By Tax Item
+세목별,3.7,15110AD6AR,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,License tax,면허세,%,Ratio,110,By Tax Item
+세목별,4423306,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,4817329,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,7616716,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,8.9,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,58.1,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,2269232,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,2465271,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,4986,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,8.6,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,-99.8,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,591217,15110AD6AW,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2011-11-22,Common facilities Tax,공동시설세,백만원,Local Tax,110,By Tax Item
+세목별,649609,15110AD6AW,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Common facilities Tax,공동시설세,백만원,Local Tax,110,By Tax Item
+세목별,9.9,15110AD6AW,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Common facilities Tax,공동시설세,%,Ratio,110,By Tax Item
+세목별,7131373,15110AD6Ac,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Registration tax,등록세,백만원,Local Tax,110,By Tax Item
+세목별,7370147,15110AD6Ac,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Registration tax,등록세,백만원,Local Tax,110,By Tax Item
+세목별,3.3,15110AD6Ac,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Registration tax,등록세,%,Ratio,110,By Tax Item
+세목별,1002264,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2011-11-22,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,1067458,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,1072214,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,6.5,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,0.4,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,2678932,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,2960611,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,10.5,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,813088,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,90789,15110AD6Ap,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Regional development tax,지역개발세,백만원,Local Tax,110,By Tax Item
+세목별,95433,15110AD6Ap,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Regional development tax,지역개발세,백만원,Local Tax,110,By Tax Item
+세목별,5.1,15110AD6Ap,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Regional development tax,지역개발세,%,Ratio,110,By Tax Item
+세목별,4794364,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,4871011,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,4966647,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,1.6,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,2,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,3287072,15110AD6Ar,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Mileage tax,주행세,백만원,Local Tax,110,By Tax Item
+세목별,3169108,15110AD6Ar,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Mileage tax,주행세,백만원,Local Tax,110,By Tax Item
+세목별,-3.6,15110AD6Ar,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Mileage tax,주행세,%,Ratio,110,By Tax Item
+세목별,0,15110AD6At,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Agricultural income tax,농업소득세,백만원,Local Tax,110,By Tax Item
+세목별,3010709,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,2874881,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,2785028,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2011,2012-11-13,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,-4.5,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,-3.1,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2011,2016-12-23,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,885,15110AD6Aw,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Comprehensive land tax,종합토지세,백만원,Local Tax,110,By Tax Item
+세목별,-815,15110AD6Aw,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Comprehensive land tax,종합토지세,백만원,Local Tax,110,By Tax Item
+세목별,-192.1,15110AD6Aw,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Comprehensive land tax,종합토지세,%,Ratio,110,By Tax Item
+세목별,808019,15110AD6Ay,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2009,2010-09-28,Business place tax,사업소세,백만원,Local Tax,110,By Tax Item
+세목별,-815,15110AD6Ay,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2010,2011-12-14,Business place tax,사업소세,백만원,Local Tax,110,By Tax Item
+세목별,-100.1,15110AD6Ay,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2010,2016-12-23,Business place tax,사업소세,%,Ratio,110,By Tax Item
+세목별,53778881,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,61725013,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,70977794,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,-0.3,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Sum,합계,%,Ratio,110,By Tax Item
+세목별,14.8,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Sum,합계,%,Ratio,110,By Tax Item
+세목별,15,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Sum,합계,%,Ratio,110,By Tax Item
+세목별,601107,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,588938,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,391554,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,-11.6,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,-2,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,-33.5,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,317519,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,1388477,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,1501507,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,7.1,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,337.3,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,8.1,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,10314721,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,9716924,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,12784416,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,0.5,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,-5.8,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,31.6,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,13317603,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,16391220,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,20810277,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,-3.5,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,23.1,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,27,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,1311947,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,1485081,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,1831318,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,5.3,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,13.2,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,23.3,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,6747257,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,6920114,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,7072064,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,2.3,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,2.6,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,2.2,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,8265136,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,8779080,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,9293705,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,2.7,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,6.2,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,5.9,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,1541,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,1050,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,58,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,-43,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,-31.9,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,-94.5,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,1041498,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,1072911,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,1088916,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,-7.8,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,3,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,1.5,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,3141814,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,5835655,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,6002721,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,3.6,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,85.7,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,2.9,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,912074,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1137934,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1351388,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,3.3,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,24.8,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,18.8,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,5024235,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,5454863,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,5814919,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,-1.1,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,8.6,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,6.6,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,2782429,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2013,2014-12-15,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,2952766,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2014,2015-12-08,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,3034951,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2015,2016-11-14,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,-3.4,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2013,2016-12-23,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,6.1,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2014,2016-12-23,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,2.8,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2015,2016-12-23,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,80409137,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,84318258,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,90460408,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,6.5,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Sum,합계,%,Ratio,110,By Tax Item
+세목별,4.9,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Sum,합계,%,Ratio,110,By Tax Item
+세목별,7.3,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Sum,합계,%,Ratio,110,By Tax Item
+세목별,715042,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,540455,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,719383,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,-17.6,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,-24.4,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,33.1,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,1863189,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,1994796,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,2129574,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,6.2,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,7.1,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,6.8,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,14439513,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,16705657,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,17425909,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,10.3,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,15.7,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,4.3,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,23486685,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,23813501,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,23914677,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,8.2,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,1.4,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,0.4,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,1607731,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,1718217,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,1837440,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,-5.9,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,6.9,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,6.9,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,7772210,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,7887738,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,7725108,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,2.9,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,1.5,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,-2.1,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,10662094,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,11532145,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,12677115,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,7.4,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,8.2,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,9.9,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,-292,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,-45,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,-3,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,-3144.4,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2020-10-29,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,84.6,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2020-10-29,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,93.3,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-29,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,1051008,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,1016437,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,970470,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,-0.9,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,-3.3,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,-4.5,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,7273752,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,7462377,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,11345472,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,13.6,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,2.6,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,52,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,1512607,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1625542,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1680564,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,4.3,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,7.5,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,3.4,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,6422967,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,6543877,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,6676986,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,2.5,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,1.9,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,2,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,3602631,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,3477561,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,3357713,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,-3.8,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2017,2018-11-08,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,-3.5,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2018,2019-10-22,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,-3.4,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2019,2020-10-13,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,112798430,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,118570661,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,112460899,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,10.5,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Sum,합계,%,Ratio,110,By Tax Item
+세목별,5.1,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Sum,합계,%,Ratio,110,By Tax Item
+세목별,-5.2,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Sum,합계,%,Ratio,110,By Tax Item
+세목별,437368,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,656202,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,404584,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,69.1,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,50,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,-38.3,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,2282900,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,2519607,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,2699572,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,7.5,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,10.4,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,7.1,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,19957325,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,24339424,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,22907408,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,17.8,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,22,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,-5.9,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,33716588,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,27715890,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,24323477,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,14.2,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,-17.8,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,-12.2,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,2155003,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,1895991,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,2017947,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,5,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,-12,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,6.4,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,8354610,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,7330161,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,7279900,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,2.7,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,-12.3,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,-0.7,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,14974323,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,16276947,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,14863879,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,8.7,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,8.7,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,-8.7,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,-1,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,-1,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,0,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,0,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,0,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,0,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,105999,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,840521,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,847685,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,-37.1,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,693,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,0.9,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,17816646,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,23930465,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,24673113,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,7.5,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,34.3,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,3.1,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,1841144,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1914662,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,1847789,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,3.6,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,4,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,-3.5,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,7598582,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,7520374,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,7010370,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,6.5,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,-1,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,-6.8,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,3557943,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,3630418,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,3585175,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,-0.6,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2021,2022-10-28,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,2,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2022,2023-11-07,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,-1.2,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2023,2024-10-08,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
+세목별,120899465,15110AD600,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Sum,합계,백만원,Local Tax,110,By Tax Item
+세목별,6,15110AD600,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Sum,합계,%,Ratio,110,By Tax Item
+세목별,1437134,15110AD6AC,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Revenue from the previous year,과년도수입,백만원,Local Tax,110,By Tax Item
+세목별,14.5,15110AD6AC,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Revenue from the previous year,과년도수입,%,Ratio,110,By Tax Item
+세목별,2848326,15110AD6AL,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Residence tax,주민세,백만원,Local Tax,110,By Tax Item
+세목별,1.9,15110AD6AL,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Residence tax,주민세,%,Ratio,110,By Tax Item
+세목별,22873732,15110AD6AL1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local income tax,지방소득세,백만원,Local Tax,110,By Tax Item
+세목별,14.6,15110AD6AL1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local income tax,지방소득세,%,Ratio,110,By Tax Item
+세목별,27507280,15110AD6AM,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Acquisition tax,취득세,백만원,Local Tax,110,By Tax Item
+세목별,6,15110AD6AM,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Acquisition tax,취득세,%,Ratio,110,By Tax Item
+세목별,2031425,15110AD6AM0,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Registration and license tax,등록면허세,백만원,Local Tax,110,By Tax Item
+세목별,-6.4,15110AD6AM0,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Registration and license tax,등록면허세,%,Ratio,110,By Tax Item
+세목별,7937272,15110AD6AN,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Automobile tax,자동차세,백만원,Local Tax,110,By Tax Item
+세목별,6.3,15110AD6AN,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Automobile tax,자동차세,%,Ratio,110,By Tax Item
+세목별,15821628,15110AD6AS,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Property tax,재산세,백만원,Local Tax,110,By Tax Item
+세목별,4.7,15110AD6AS,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Property tax,재산세,%,Ratio,110,By Tax Item
+세목별,-17,15110AD6AU,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,City planning tax,도시계획세,백만원,Local Tax,110,By Tax Item
+세목별,0,15110AD6AU,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,City planning tax,도시계획세,%,Ratio,110,By Tax Item
+세목별,848980,15110AD6Ao,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Leisure tax,레저세,백만원,Local Tax,110,By Tax Item
+세목별,-2.8,15110AD6Ao,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Leisure tax,레저세,%,Ratio,110,By Tax Item
+세목별,26783926,15110AD6Ao1,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local consumption tax,지방소비세,백만원,Local Tax,110,By Tax Item
+세목별,3.6,15110AD6Ao1,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local consumption tax,지방소비세,%,Ratio,110,By Tax Item
+세목별,1979282,15110AD6Ao2,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Regional resource facilities tax,지역자원시설세,백만원,Local Tax,110,By Tax Item
+세목별,2.6,15110AD6Ao2,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Regional resource facilities tax,지역자원시설세,%,Ratio,110,By Tax Item
+세목별,7386203,15110AD6Aq,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local education tax,지방교육세,백만원,Local Tax,110,By Tax Item
+세목별,2.2,15110AD6Aq,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Local education tax,지방교육세,%,Ratio,110,By Tax Item
+세목별,3444294,15110AD6Au,A,1000000won,16110AAE2,TX_11007_A001,금액,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Tobacco consumption tax,담배소비세,백만원,Local Tax,110,By Tax Item
+세목별,-1.7,15110AD6Au,A,%,16110AAE3,TX_11007_A001,신장률,2-1. 지방세 세목별 세수 신장률,2025,2026-10-20,Tobacco consumption tax,담배소비세,%,Ratio,110,By Tax Item
