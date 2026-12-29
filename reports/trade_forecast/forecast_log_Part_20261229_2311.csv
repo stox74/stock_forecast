@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+902920,ok,ok,ok
+9030,ok,ok,ok
+903040,ok,ok,ok
+903082,ok,ok,ok
+903090,ok,ok,ok
+9031,ok,ok,ok
+903141,ok,ok,ok
+903149,ok,ok,ok
+903180,ok,ok,ok
+903190,ok,ok,ok
+9032,ok,ok,ok
+903289,ok,ok,ok
+9301,ok,ok (빈 달 3개 0 채움),ok
+930591,ok,ok,ok
+930630,ok,ok,ok
+930690,ok,ok,ok
+9401,ok,ok,ok
+940130,skip,"끊김 (최신월 2022-03, 56개월 뒤처짐)",끊김
+940199,skip,길이 59개월 < 60,길이 N개월 < N
+940330,ok,ok,ok
+940340,ok,ok,ok
+9405,ok,ok,ok
+940540,skip,"끊김 (최신월 2022-10, 49개월 뒤처짐)",끊김
+950300,ok,ok,ok
+961610,ok,ok,ok
+961900,ok,ok,ok
+970191,skip,길이 59개월 < 60,길이 N개월 < N

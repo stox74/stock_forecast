@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+845129,ok,ok,ok
+845530,ok,ok,ok
+845611,ok,ok,ok
+8457,ok,ok,ok
+845710,ok,ok,ok
+8458,ok,ok,ok
+845811,ok,ok,ok
+845891,ok,ok,ok
+845931,skip,빈 달 16개,빈 달 N개
+8462,ok,ok,ok
+846229,ok,ok,ok
+846630,ok,ok,ok
+846693,ok,ok,ok
+846729,ok,ok,ok
+8471,ok,ok,ok
+847130,ok,ok,ok
+847150,ok,ok,ok
+847170,ok,ok,ok
+847290,ok,ok,ok
+8473,ok,ok,ok
+847330,ok,ok,ok
+847432,ok,ok (빈 달 3개 0 채움),ok
+847710,ok,ok,ok
+847790,ok,ok,ok
+8479,ok,ok,ok
+847950,ok,ok,ok
+847981,ok,ok,ok

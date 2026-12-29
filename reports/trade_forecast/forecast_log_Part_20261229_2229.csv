@@ -1,0 +1,29 @@
+﻿hs_code,result,reason,reason_type
+330590,ok,ok,ok
+330610,ok,ok,ok
+330730,ok,ok,ok
+330790,ok,ok,ok
+3307909000,ok,ok,ok
+340130,ok,ok,ok
+3402,ok,ok,ok
+340212,skip,"끊김 (최신월 2021-12, 59개월 뒤처짐)",끊김
+340231,skip,길이 59개월 < 60,길이 N개월 < N
+340290,ok,ok,ok
+340420,ok,ok,ok
+340490,ok,ok,ok
+350610,ok,ok,ok
+350691,ok,ok,ok
+350790,ok,ok,ok
+360610,ok,ok,ok
+370199,ok,ok,ok
+370298,ok,ok,ok
+370500,ok,ok,ok
+3707,ok,ok,ok
+370790,ok,ok,ok
+3808,ok,ok,ok
+380891,ok,ok,ok
+380892,ok,ok,ok
+380991,ok,ok,ok
+381230,skip,"끊김 (최신월 2017-01, 118개월 뒤처짐)",끊김
+381239,ok,ok,ok
+381700,ok,ok,ok

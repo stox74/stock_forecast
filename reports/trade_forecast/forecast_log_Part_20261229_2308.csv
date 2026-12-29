@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+854121,ok,ok,ok
+854129,ok,ok,ok
+854140,skip,"끊김 (최신월 2022-03, 56개월 뒤처짐)",끊김
+854141,skip,길이 59개월 < 60,길이 N개월 < N
+854142,skip,길이 59개월 < 60,길이 N개월 < N
+854149,skip,길이 59개월 < 60,길이 N개월 < N
+854159,skip,길이 59개월 < 60,길이 N개월 < N
+8542,ok,ok,ok
+854231,ok,ok,ok
+854232,ok,ok,ok
+854233,ok,ok,ok
+854239,ok,ok,ok
+854290,ok,ok,ok
+8543,ok,ok,ok
+854321,skip,자료 없음,자료 없음
+854370,ok,ok,ok
+854390,ok,ok,ok
+8544,ok,ok,ok
+854411,ok,ok,ok
+854420,ok,ok,ok
+854430,ok,ok,ok
+854442,ok,ok,ok
+854449,ok,ok,ok
+854460,ok,ok,ok
+854470,ok,ok,ok
+854519,ok,ok,ok
+854710,ok,ok,ok

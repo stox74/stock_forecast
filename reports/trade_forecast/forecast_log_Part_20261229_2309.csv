@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+854720,ok,ok,ok
+860310,skip,빈 달 29개,빈 달 N개
+860900,ok,ok,ok
+8701,ok,ok,ok
+870191,ok,ok,ok
+870192,ok,ok,ok
+870193,ok,ok,ok
+8702,ok,ok,ok
+870210,ok,ok,ok
+8703,ok,ok,ok
+870321,ok,ok,ok
+870322,ok,ok,ok
+870323,ok,ok,ok
+870324,ok,ok,ok
+870332,ok,ok,ok
+870333,ok,ok,ok
+870340,ok,ok,ok
+870360,ok,ok,ok
+870380,ok,ok,ok
+8704,ok,ok,ok
+870421,ok,ok,ok
+870431,ok,ok,ok
+870460,skip,길이 59개월 < 60,길이 N개월 < N
+870530,ok,ok (빈 달 2개 0 채움),ok
+870590,ok,ok,ok
+8708,ok,ok,ok
+870810,ok,ok,ok

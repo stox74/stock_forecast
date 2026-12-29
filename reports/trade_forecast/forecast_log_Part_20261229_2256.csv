@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+840110,skip,빈 달 133개,빈 달 N개
+8402,ok,ok,ok
+840211,skip,"끊김 (최신월 2026-05, 6개월 뒤처짐)",끊김
+840290,ok,ok,ok
+840310,ok,ok,ok
+8404,ok,ok,ok
+840410,ok,ok,ok
+840690,ok,ok,ok
+8407,ok,ok,ok
+840733,ok,ok,ok
+840734,ok,ok,ok
+8408,ok,ok,ok
+840810,ok,ok,ok
+840820,ok,ok,ok
+840890,ok,ok,ok
+8409,ok,ok,ok
+840991,ok,ok,ok
+840999,ok,ok,ok
+841090,ok,ok,ok
+8411,ok,ok,ok
+841112,ok,ok,ok
+841191,ok,ok,ok
+8412,ok,ok,ok
+841221,ok,ok,ok
+841229,ok,ok,ok
+841330,ok,ok,ok
+841340,ok,ok,ok

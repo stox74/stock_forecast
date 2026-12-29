@@ -55,7 +55,7 @@ PROJECT_ROOT = setup_project_path()
 
 import pandas as pd  # noqa: E402
 
-from DATA.hs_code_map_v3 import HS_CODE_MAP, build_collection_list  # noqa: E402
+from DATA.hs_code_map_v6 import HS_CODE_MAP, build_collection_list  # noqa: E402
 from trade_data_import_v2 import get_trade_data_by_hscode, check_trade_series, get_latest_month  # noqa: E402
 from multi_model_trade_forecast import forecast_trade_multi_models  # noqa: E402
 from ensemble_trade_forecast import build_ensemble_columns  # noqa: E402

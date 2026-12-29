@@ -1,0 +1,28 @@
+﻿hs_code,result,reason,reason_type
+850434,ok,ok,ok
+850440,ok,ok,ok
+850450,ok,ok,ok
+850490,ok,ok,ok
+850590,ok,ok,ok
+850650,ok,ok,ok
+8507,ok,ok,ok
+850710,ok,ok,ok
+850760,ok,ok,ok
+850790,ok,ok,ok
+850819,ok,ok,ok
+8511,ok,ok,ok
+851130,ok,ok,ok
+851150,ok,ok,ok
+851220,ok,ok,ok
+851290,ok,ok,ok
+851419,skip,길이 59개월 < 60,길이 N개월 < N
+851580,ok,ok,ok
+8516,ok,ok,ok
+851660,ok,ok,ok
+851680,ok,ok,ok
+851690,ok,ok,ok
+8517,ok,ok,ok
+851712,skip,"끊김 (최신월 2022-05, 54개월 뒤처짐)",끊김
+851713,skip,길이 59개월 < 60,길이 N개월 < N
+851762,ok,ok,ok
+851770,skip,"끊김 (최신월 2022-09, 50개월 뒤처짐)",끊김

@@ -1,0 +1,503 @@
+[수요 코드] fd_driver_map_2d.code: 24개
+[수요 코드] fd_driver_ref_2g.code: 247개
+[수요 코드] kr_company_hs_map.hs_code: 501개
+[수요 코드] korea_company_region_hscode_map.hs_code: 3개
+[목록] 정적 678 + DB 수요 196 = 874개
+[추가 예측] 2026-12-29 이후 예측이 있는 코드 288개는 건너뜁니다 (전체 874개)
+[추가 예측] 이번에 예측할 코드 27개 / 이 파트 27개: 7318, 731815, 731816, 732182, 732290, 732599, 7326, 732690, 740200, 7403, 740311, 740329, 7404, 740400, 7407, 740721, 7408, 740811, 740819, 7409, 740911, 740921, 740990, 741011, 741021, 741110, 741980
+[기준] 테이블 최신월 2026-11
+============================================================
+수출 예측 배치 시작 | Part 17/32 [442:469] (전체 874) 중 예측 없는 27개 | 27개 | 모형 ['sarima', 'ets', 'prophet', 'lstm', 'theta']
+============================================================
+[초기] [MEMORY-OK] 414.86 MB (0.3%)
+
+[1/27] 7318
+[시작] HS Code 7318 처리 (메모리: 414.86 MB)
+[처리중] 7318: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 415.52 MB
+[메모리] find_best_sarima_params 실행 전: 415.53 MB
+[메모리] find_best_sarima_params 실행 후: 442.04 MB (변화: +26.51 MB)
+[메모리] forecast_sarima 실행 후: 422.31 MB (변화: +6.79 MB)
+[메모리] forecast_ets 실행 전: 422.31 MB
+[메모리] forecast_ets 실행 후: 422.61 MB (변화: +0.30 MB)
+[메모리] forecast_prophet 실행 전: 422.61 MB
+[메모리] forecast_prophet 실행 후: 423.04 MB (변화: +0.42 MB)
+[메모리] forecast_lstm 실행 전: 423.04 MB
+2026-12-29 22:43:54.017814: E tensorflow/stream_executor/cuda/cuda_driver.cc:265] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+[메모리] forecast_lstm 실행 후: 487.51 MB (변화: +64.47 MB)
+[메모리] forecast_theta 실행 전: 487.51 MB
+[메모리] forecast_theta 실행 후: 487.68 MB (변화: +0.17 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7318 처리 (메모리: 487.90 MB, 변화: +73.04 MB)
+
+[2/27] 731815
+[시작] HS Code 731815 처리 (메모리: 487.90 MB)
+[처리중] 731815: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 487.90 MB
+[메모리] find_best_sarima_params 실행 전: 487.90 MB
+[메모리] find_best_sarima_params 실행 후: 520.64 MB (변화: +32.73 MB)
+[메모리] forecast_sarima 실행 후: 499.87 MB (변화: +11.97 MB)
+[메모리] forecast_ets 실행 전: 499.87 MB
+[메모리] forecast_ets 실행 후: 500.19 MB (변화: +0.32 MB)
+[메모리] forecast_prophet 실행 전: 500.19 MB
+[메모리] forecast_prophet 실행 후: 500.19 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 500.19 MB
+[메모리] forecast_lstm 실행 후: 498.40 MB (변화: -1.79 MB)
+[메모리] forecast_theta 실행 전: 498.40 MB
+[메모리] forecast_theta 실행 후: 498.41 MB (변화: +0.02 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 731815 처리 (메모리: 498.41 MB, 변화: +10.51 MB)
+
+[3/27] 731816
+[시작] HS Code 731816 처리 (메모리: 498.41 MB)
+[처리중] 731816: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 498.41 MB
+[메모리] find_best_sarima_params 실행 전: 498.41 MB
+[메모리] find_best_sarima_params 실행 후: 525.57 MB (변화: +27.16 MB)
+[메모리] forecast_sarima 실행 후: 504.81 MB (변화: +6.39 MB)
+[메모리] forecast_ets 실행 전: 504.81 MB
+[메모리] forecast_ets 실행 후: 505.11 MB (변화: +0.30 MB)
+[메모리] forecast_prophet 실행 전: 505.11 MB
+[메모리] forecast_prophet 실행 후: 505.11 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 505.11 MB
+[메모리] forecast_lstm 실행 후: 498.54 MB (변화: -6.57 MB)
+[메모리] forecast_theta 실행 전: 498.54 MB
+[메모리] forecast_theta 실행 후: 498.54 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 731816 처리 (메모리: 498.54 MB, 변화: +0.13 MB)
+
+[4/27] 732182
+[시작] HS Code 732182 처리 (메모리: 498.54 MB)
+[처리중] 732182: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 498.54 MB
+[메모리] find_best_sarima_params 실행 전: 498.54 MB
+[메모리] find_best_sarima_params 실행 후: 533.43 MB (변화: +34.89 MB)
+[메모리] forecast_sarima 실행 후: 512.66 MB (변화: +14.12 MB)
+[메모리] forecast_ets 실행 전: 512.66 MB
+[메모리] forecast_ets 실행 후: 512.92 MB (변화: +0.26 MB)
+[메모리] forecast_prophet 실행 전: 512.92 MB
+[메모리] forecast_prophet 실행 후: 512.92 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 512.92 MB
+[메모리] forecast_lstm 실행 후: 501.53 MB (변화: -11.39 MB)
+[메모리] forecast_theta 실행 전: 501.53 MB
+[메모리] forecast_theta 실행 후: 501.54 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 732182 처리 (메모리: 501.54 MB, 변화: +3.00 MB)
+
+[5/27] 732290
+[시작] HS Code 732290 처리 (메모리: 501.54 MB)
+[처리중] 732290: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 501.54 MB
+[메모리] find_best_sarima_params 실행 전: 501.54 MB
+[메모리] find_best_sarima_params 실행 후: 541.59 MB (변화: +40.05 MB)
+[메모리] forecast_sarima 실행 후: 520.41 MB (변화: +18.87 MB)
+[메모리] forecast_ets 실행 전: 520.41 MB
+[메모리] forecast_ets 실행 후: 520.66 MB (변화: +0.25 MB)
+[메모리] forecast_prophet 실행 전: 520.66 MB
+[메모리] forecast_prophet 실행 후: 520.66 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 520.66 MB
+[메모리] forecast_lstm 실행 후: 501.63 MB (변화: -19.03 MB)
+[메모리] forecast_theta 실행 전: 501.63 MB
+[메모리] forecast_theta 실행 후: 501.63 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 732290 처리 (메모리: 501.63 MB, 변화: +0.09 MB)
+
+[6/27] 732599
+[시작] HS Code 732599 처리 (메모리: 501.63 MB)
+[처리중] 732599: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 501.63 MB
+[메모리] find_best_sarima_params 실행 전: 501.63 MB
+[메모리] find_best_sarima_params 실행 후: 542.01 MB (변화: +40.38 MB)
+[메모리] forecast_sarima 실행 후: 521.94 MB (변화: +20.31 MB)
+[메모리] forecast_ets 실행 전: 521.94 MB
+[메모리] forecast_ets 실행 후: 522.13 MB (변화: +0.19 MB)
+[메모리] forecast_prophet 실행 전: 522.13 MB
+[메모리] forecast_prophet 실행 후: 522.13 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 522.13 MB
+[메모리] forecast_lstm 실행 후: 501.46 MB (변화: -20.67 MB)
+[메모리] forecast_theta 실행 전: 501.46 MB
+[메모리] forecast_theta 실행 후: 501.47 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 732599 처리 (메모리: 501.47 MB, 변화: -0.16 MB)
+
+[7/27] 7326
+[시작] HS Code 7326 처리 (메모리: 501.47 MB)
+[처리중] 7326: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 501.47 MB
+[메모리] find_best_sarima_params 실행 전: 501.47 MB
+[메모리] find_best_sarima_params 실행 후: 539.58 MB (변화: +38.11 MB)
+[메모리] forecast_sarima 실행 후: 519.81 MB (변화: +18.34 MB)
+[메모리] forecast_ets 실행 전: 519.81 MB
+[메모리] forecast_ets 실행 후: 520.01 MB (변화: +0.20 MB)
+[메모리] forecast_prophet 실행 전: 520.01 MB
+[메모리] forecast_prophet 실행 후: 520.01 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 520.01 MB
+[메모리] forecast_lstm 실행 후: 501.07 MB (변화: -18.94 MB)
+[메모리] forecast_theta 실행 전: 501.07 MB
+[메모리] forecast_theta 실행 후: 501.07 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7326 처리 (메모리: 501.07 MB, 변화: -0.40 MB)
+
+[8/27] 732690
+[시작] HS Code 732690 처리 (메모리: 501.07 MB)
+[처리중] 732690: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 501.07 MB
+[메모리] find_best_sarima_params 실행 전: 501.07 MB
+[메모리] find_best_sarima_params 실행 후: 540.62 MB (변화: +39.55 MB)
+[메모리] forecast_sarima 실행 후: 519.83 MB (변화: +18.76 MB)
+[메모리] forecast_ets 실행 전: 519.83 MB
+[메모리] forecast_ets 실행 후: 520.01 MB (변화: +0.18 MB)
+[메모리] forecast_prophet 실행 전: 520.01 MB
+[메모리] forecast_prophet 실행 후: 520.01 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 520.01 MB
+[메모리] forecast_lstm 실행 후: 505.30 MB (변화: -14.71 MB)
+[메모리] forecast_theta 실행 전: 505.30 MB
+[메모리] forecast_theta 실행 후: 505.31 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 732690 처리 (메모리: 505.31 MB, 변화: +4.23 MB)
+
+[9/27] 740200
+[시작] HS Code 740200 처리 (메모리: 505.31 MB)
+[처리중] 740200: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 505.31 MB
+[메모리] find_best_sarima_params 실행 전: 505.31 MB
+[메모리] find_best_sarima_params 실행 후: 546.53 MB (변화: +41.22 MB)
+[메모리] forecast_sarima 실행 후: 525.57 MB (변화: +20.26 MB)
+[메모리] forecast_ets 실행 전: 525.57 MB
+[메모리] forecast_ets 실행 후: 525.82 MB (변화: +0.25 MB)
+[메모리] forecast_prophet 실행 전: 525.82 MB
+[메모리] forecast_prophet 실행 후: 525.82 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 525.82 MB
+[메모리] forecast_lstm 실행 후: 504.56 MB (변화: -21.26 MB)
+[메모리] forecast_theta 실행 전: 504.56 MB
+[메모리] forecast_theta 실행 후: 504.57 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740200 처리 (메모리: 504.57 MB, 변화: -0.74 MB)
+
+[10/27] 7403
+[시작] HS Code 7403 처리 (메모리: 504.57 MB)
+[처리중] 7403: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 504.57 MB
+[메모리] find_best_sarima_params 실행 전: 504.57 MB
+[메모리] find_best_sarima_params 실행 후: 547.85 MB (변화: +43.28 MB)
+[메모리] forecast_sarima 실행 후: 528.10 MB (변화: +23.53 MB)
+[메모리] forecast_ets 실행 전: 528.10 MB
+[메모리] forecast_ets 실행 후: 528.33 MB (변화: +0.23 MB)
+[메모리] forecast_prophet 실행 전: 528.33 MB
+[메모리] forecast_prophet 실행 후: 528.33 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 528.33 MB
+[메모리] forecast_lstm 실행 후: 508.88 MB (변화: -19.45 MB)
+[메모리] forecast_theta 실행 전: 508.88 MB
+[메모리] forecast_theta 실행 후: 508.88 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7403 처리 (메모리: 508.88 MB, 변화: +4.31 MB)
+[집계] 성공 10, 스킵 0, 오류 0
+
+[11/27] 740311
+[시작] HS Code 740311 처리 (메모리: 508.88 MB)
+[처리중] 740311: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 508.90 MB
+[메모리] find_best_sarima_params 실행 전: 508.90 MB
+[메모리] find_best_sarima_params 실행 후: 549.58 MB (변화: +40.68 MB)
+[메모리] forecast_sarima 실행 후: 528.65 MB (변화: +19.75 MB)
+[메모리] forecast_ets 실행 전: 528.65 MB
+[메모리] forecast_ets 실행 후: 528.89 MB (변화: +0.24 MB)
+[메모리] forecast_prophet 실행 전: 528.89 MB
+[메모리] forecast_prophet 실행 후: 528.89 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 528.89 MB
+[메모리] forecast_lstm 실행 후: 507.16 MB (변화: -21.73 MB)
+[메모리] forecast_theta 실행 전: 507.16 MB
+[메모리] forecast_theta 실행 후: 507.17 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740311 처리 (메모리: 507.17 MB, 변화: -1.71 MB)
+
+[12/27] 740329
+[시작] HS Code 740329 처리 (메모리: 507.17 MB)
+[처리중] 740329: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 507.17 MB
+[메모리] find_best_sarima_params 실행 전: 507.17 MB
+[메모리] find_best_sarima_params 실행 후: 546.92 MB (변화: +39.75 MB)
+[메모리] forecast_sarima 실행 후: 525.93 MB (변화: +18.76 MB)
+[메모리] forecast_ets 실행 전: 525.93 MB
+[메모리] forecast_ets 실행 후: 526.17 MB (변화: +0.24 MB)
+[메모리] forecast_prophet 실행 전: 526.17 MB
+[메모리] forecast_prophet 실행 후: 526.17 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 526.17 MB
+[메모리] forecast_lstm 실행 후: 509.14 MB (변화: -17.03 MB)
+[메모리] forecast_theta 실행 전: 509.14 MB
+[메모리] forecast_theta 실행 후: 509.14 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740329 처리 (메모리: 509.14 MB, 변화: +1.97 MB)
+
+[13/27] 7404
+[시작] HS Code 7404 처리 (메모리: 509.14 MB)
+[처리중] 7404: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 509.14 MB
+[메모리] find_best_sarima_params 실행 전: 509.14 MB
+[메모리] find_best_sarima_params 실행 후: 549.14 MB (변화: +40.00 MB)
+[메모리] forecast_sarima 실행 후: 529.42 MB (변화: +20.28 MB)
+[메모리] forecast_ets 실행 전: 529.42 MB
+[메모리] forecast_ets 실행 후: 529.56 MB (변화: +0.14 MB)
+[메모리] forecast_prophet 실행 전: 529.56 MB
+[메모리] forecast_prophet 실행 후: 529.56 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 529.56 MB
+[메모리] forecast_lstm 실행 후: 509.64 MB (변화: -19.92 MB)
+[메모리] forecast_theta 실행 전: 509.64 MB
+[메모리] forecast_theta 실행 후: 509.64 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7404 처리 (메모리: 509.64 MB, 변화: +0.50 MB)
+
+[14/27] 740400
+[시작] HS Code 740400 처리 (메모리: 509.64 MB)
+[처리중] 740400: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 509.65 MB
+[메모리] find_best_sarima_params 실행 전: 509.65 MB
+[메모리] find_best_sarima_params 실행 후: 549.01 MB (변화: +39.36 MB)
+[메모리] forecast_sarima 실행 후: 528.19 MB (변화: +18.54 MB)
+[메모리] forecast_ets 실행 전: 528.19 MB
+[메모리] forecast_ets 실행 후: 528.38 MB (변화: +0.20 MB)
+[메모리] forecast_prophet 실행 전: 528.38 MB
+[메모리] forecast_prophet 실행 후: 528.38 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 528.38 MB
+[메모리] forecast_lstm 실행 후: 509.39 MB (변화: -18.99 MB)
+[메모리] forecast_theta 실행 전: 509.39 MB
+[메모리] forecast_theta 실행 후: 509.40 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740400 처리 (메모리: 509.40 MB, 변화: -0.25 MB)
+
+[15/27] 7407
+[시작] HS Code 7407 처리 (메모리: 509.40 MB)
+[처리중] 7407: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 509.40 MB
+[메모리] find_best_sarima_params 실행 전: 509.40 MB
+[메모리] find_best_sarima_params 실행 후: 547.45 MB (변화: +38.05 MB)
+[메모리] forecast_sarima 실행 후: 527.67 MB (변화: +18.27 MB)
+[메모리] forecast_ets 실행 전: 527.67 MB
+[메모리] forecast_ets 실행 후: 527.88 MB (변화: +0.21 MB)
+[메모리] forecast_prophet 실행 전: 527.88 MB
+[메모리] forecast_prophet 실행 후: 527.88 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 527.88 MB
+[메모리] forecast_lstm 실행 후: 511.41 MB (변화: -16.47 MB)
+[메모리] forecast_theta 실행 전: 511.41 MB
+[메모리] forecast_theta 실행 후: 511.41 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7407 처리 (메모리: 511.41 MB, 변화: +2.01 MB)
+
+[16/27] 740721
+[시작] HS Code 740721 처리 (메모리: 511.41 MB)
+[처리중] 740721: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.41 MB
+[메모리] find_best_sarima_params 실행 전: 511.41 MB
+[메모리] find_best_sarima_params 실행 후: 549.74 MB (변화: +38.32 MB)
+[메모리] forecast_sarima 실행 후: 528.93 MB (변화: +17.52 MB)
+[메모리] forecast_ets 실행 전: 528.93 MB
+[메모리] forecast_ets 실행 후: 529.15 MB (변화: +0.21 MB)
+[메모리] forecast_prophet 실행 전: 529.15 MB
+[메모리] forecast_prophet 실행 후: 529.15 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 529.15 MB
+[메모리] forecast_lstm 실행 후: 511.71 MB (변화: -17.43 MB)
+[메모리] forecast_theta 실행 전: 511.71 MB
+[메모리] forecast_theta 실행 후: 511.72 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740721 처리 (메모리: 511.72 MB, 변화: +0.31 MB)
+
+[17/27] 7408
+[시작] HS Code 7408 처리 (메모리: 511.72 MB)
+[처리중] 7408: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.72 MB
+[메모리] find_best_sarima_params 실행 전: 511.72 MB
+[메모리] find_best_sarima_params 실행 후: 549.50 MB (변화: +37.78 MB)
+[메모리] forecast_sarima 실행 후: 529.47 MB (변화: +17.75 MB)
+[메모리] forecast_ets 실행 전: 529.47 MB
+[메모리] forecast_ets 실행 후: 529.68 MB (변화: +0.21 MB)
+[메모리] forecast_prophet 실행 전: 529.68 MB
+[메모리] forecast_prophet 실행 후: 529.68 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 529.68 MB
+[메모리] forecast_lstm 실행 후: 511.56 MB (변화: -18.12 MB)
+[메모리] forecast_theta 실행 전: 511.56 MB
+[메모리] forecast_theta 실행 후: 511.56 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7408 처리 (메모리: 511.56 MB, 변화: -0.16 MB)
+
+[18/27] 740811
+[시작] HS Code 740811 처리 (메모리: 511.56 MB)
+[처리중] 740811: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.56 MB
+[메모리] find_best_sarima_params 실행 전: 511.56 MB
+[메모리] find_best_sarima_params 실행 후: 549.51 MB (변화: +37.95 MB)
+[메모리] forecast_sarima 실행 후: 528.61 MB (변화: +17.05 MB)
+[메모리] forecast_ets 실행 전: 528.61 MB
+[메모리] forecast_ets 실행 후: 528.83 MB (변화: +0.22 MB)
+[메모리] forecast_prophet 실행 전: 528.83 MB
+[메모리] forecast_prophet 실행 후: 528.83 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 528.83 MB
+[메모리] forecast_lstm 실행 후: 512.25 MB (변화: -16.58 MB)
+[메모리] forecast_theta 실행 전: 512.25 MB
+[메모리] forecast_theta 실행 후: 512.25 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740811 처리 (메모리: 512.25 MB, 변화: +0.69 MB)
+
+[19/27] 740819
+[시작] HS Code 740819 처리 (메모리: 512.25 MB)
+[처리중] 740819: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 512.25 MB
+[메모리] find_best_sarima_params 실행 전: 512.25 MB
+[메모리] find_best_sarima_params 실행 후: 550.77 MB (변화: +38.52 MB)
+[메모리] forecast_sarima 실행 후: 529.73 MB (변화: +17.48 MB)
+[메모리] forecast_ets 실행 전: 529.73 MB
+[메모리] forecast_ets 실행 후: 529.90 MB (변화: +0.17 MB)
+[메모리] forecast_prophet 실행 전: 529.90 MB
+[메모리] forecast_prophet 실행 후: 529.90 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 529.90 MB
+[메모리] forecast_lstm 실행 후: 510.44 MB (변화: -19.46 MB)
+[메모리] forecast_theta 실행 전: 510.44 MB
+[메모리] forecast_theta 실행 후: 510.45 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740819 처리 (메모리: 510.45 MB, 변화: -1.81 MB)
+
+[20/27] 7409
+[시작] HS Code 7409 처리 (메모리: 510.45 MB)
+[처리중] 7409: 227개월 2008-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 510.45 MB
+[메모리] find_best_sarima_params 실행 전: 510.45 MB
+[메모리] find_best_sarima_params 실행 후: 551.02 MB (변화: +40.58 MB)
+[메모리] forecast_sarima 실행 후: 531.28 MB (변화: +20.83 MB)
+[메모리] forecast_ets 실행 전: 531.28 MB
+[메모리] forecast_ets 실행 후: 531.51 MB (변화: +0.23 MB)
+[메모리] forecast_prophet 실행 전: 531.51 MB
+[메모리] forecast_prophet 실행 후: 531.51 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 531.51 MB
+[메모리] forecast_lstm 실행 후: 511.96 MB (변화: -19.55 MB)
+[메모리] forecast_theta 실행 전: 511.96 MB
+[메모리] forecast_theta 실행 후: 511.96 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 7409 처리 (메모리: 511.96 MB, 변화: +1.51 MB)
+[집계] 성공 20, 스킵 0, 오류 0
+
+[21/27] 740911
+[시작] HS Code 740911 처리 (메모리: 511.96 MB)
+[처리중] 740911: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.96 MB
+[메모리] find_best_sarima_params 실행 전: 511.96 MB
+[메모리] find_best_sarima_params 실행 후: 553.74 MB (변화: +41.78 MB)
+[메모리] forecast_sarima 실행 후: 532.82 MB (변화: +20.86 MB)
+[메모리] forecast_ets 실행 전: 532.82 MB
+[메모리] forecast_ets 실행 후: 533.07 MB (변화: +0.25 MB)
+[메모리] forecast_prophet 실행 전: 533.07 MB
+[메모리] forecast_prophet 실행 후: 533.07 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 533.07 MB
+[메모리] forecast_lstm 실행 후: 513.23 MB (변화: -19.84 MB)
+[메모리] forecast_theta 실행 전: 513.23 MB
+[메모리] forecast_theta 실행 후: 513.23 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740911 처리 (메모리: 513.23 MB, 변화: +1.27 MB)
+
+[22/27] 740921
+[시작] HS Code 740921 처리 (메모리: 513.23 MB)
+[처리중] 740921: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 513.23 MB
+[메모리] find_best_sarima_params 실행 전: 513.23 MB
+[메모리] find_best_sarima_params 실행 후: 553.49 MB (변화: +40.26 MB)
+[메모리] forecast_sarima 실행 후: 532.70 MB (변화: +19.47 MB)
+[메모리] forecast_ets 실행 전: 532.70 MB
+[메모리] forecast_ets 실행 후: 532.95 MB (변화: +0.24 MB)
+[메모리] forecast_prophet 실행 전: 532.95 MB
+[메모리] forecast_prophet 실행 후: 532.95 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 532.95 MB
+[메모리] forecast_lstm 실행 후: 512.40 MB (변화: -20.54 MB)
+[메모리] forecast_theta 실행 전: 512.40 MB
+[메모리] forecast_theta 실행 후: 512.40 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740921 처리 (메모리: 512.40 MB, 변화: -0.83 MB)
+
+[23/27] 740990
+[시작] HS Code 740990 처리 (메모리: 512.40 MB)
+[처리중] 740990: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 512.40 MB
+[메모리] find_best_sarima_params 실행 전: 512.40 MB
+[메모리] find_best_sarima_params 실행 후: 550.87 MB (변화: +38.46 MB)
+[메모리] forecast_sarima 실행 후: 530.06 MB (변화: +17.66 MB)
+[메모리] forecast_ets 실행 전: 530.06 MB
+[메모리] forecast_ets 실행 후: 530.27 MB (변화: +0.21 MB)
+[메모리] forecast_prophet 실행 전: 530.27 MB
+[메모리] forecast_prophet 실행 후: 530.27 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 530.27 MB
+[메모리] forecast_lstm 실행 후: 511.91 MB (변화: -18.36 MB)
+[메모리] forecast_theta 실행 전: 511.91 MB
+[메모리] forecast_theta 실행 후: 511.91 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 740990 처리 (메모리: 511.91 MB, 변화: -0.49 MB)
+
+[24/27] 741011
+[시작] HS Code 741011 처리 (메모리: 511.91 MB)
+[처리중] 741011: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.91 MB
+[메모리] find_best_sarima_params 실행 전: 511.91 MB
+[메모리] find_best_sarima_params 실행 후: 550.52 MB (변화: +38.61 MB)
+[메모리] forecast_sarima 실행 후: 529.71 MB (변화: +17.80 MB)
+[메모리] forecast_ets 실행 전: 529.71 MB
+[메모리] forecast_ets 실행 후: 529.88 MB (변화: +0.16 MB)
+[메모리] forecast_prophet 실행 전: 529.88 MB
+[메모리] forecast_prophet 실행 후: 529.88 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 529.88 MB
+[메모리] forecast_lstm 실행 후: 511.45 MB (변화: -18.43 MB)
+[메모리] forecast_theta 실행 전: 511.45 MB
+[메모리] forecast_theta 실행 후: 511.46 MB (변화: +0.01 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 741011 처리 (메모리: 511.46 MB, 변화: -0.45 MB)
+
+[25/27] 741021
+[시작] HS Code 741021 처리 (메모리: 511.46 MB)
+[처리중] 741021: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 511.46 MB
+[메모리] find_best_sarima_params 실행 전: 511.46 MB
+[메모리] find_best_sarima_params 실행 후: 548.81 MB (변화: +37.36 MB)
+[메모리] forecast_sarima 실행 후: 528.00 MB (변화: +16.54 MB)
+[메모리] forecast_ets 실행 전: 528.00 MB
+[메모리] forecast_ets 실행 후: 528.23 MB (변화: +0.23 MB)
+[메모리] forecast_prophet 실행 전: 528.23 MB
+[메모리] forecast_prophet 실행 후: 528.23 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 528.23 MB
+[메모리] forecast_lstm 실행 후: 512.81 MB (변화: -15.41 MB)
+[메모리] forecast_theta 실행 전: 512.81 MB
+[메모리] forecast_theta 실행 후: 512.82 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 741021 처리 (메모리: 512.82 MB, 변화: +1.36 MB)
+
+[26/27] 741110
+[시작] HS Code 741110 처리 (메모리: 512.82 MB)
+[처리중] 741110: 239개월 2007-01~2026-11 | ok
+[메모리] forecast_sarima 실행 전: 512.82 MB
+[메모리] find_best_sarima_params 실행 전: 512.82 MB
+[메모리] find_best_sarima_params 실행 후: 553.69 MB (변화: +40.87 MB)
+[메모리] forecast_sarima 실행 후: 532.84 MB (변화: +20.02 MB)
+[메모리] forecast_ets 실행 전: 532.84 MB
+[메모리] forecast_ets 실행 후: 532.98 MB (변화: +0.14 MB)
+[메모리] forecast_prophet 실행 전: 532.98 MB
+[메모리] forecast_prophet 실행 후: 532.98 MB (변화: +0.00 MB)
+[메모리] forecast_lstm 실행 전: 532.98 MB
+[메모리] forecast_lstm 실행 후: 514.41 MB (변화: -18.57 MB)
+[메모리] forecast_theta 실행 전: 514.41 MB
+[메모리] forecast_theta 실행 후: 514.41 MB (변화: +0.00 MB)
+[WARN] 일부 모델 예측 실패: {'Prophet': "Prophet 적합 실패: 'Prophet' object has no attribute 'stan_backend'"}
+[완료] HS Code 741110 처리 (메모리: 514.41 MB, 변화: +1.59 MB)
+
+[27/27] 741980
+[시작] HS Code 741980 처리 (메모리: 514.41 MB)
+[SKIP] 741980: 길이 59개월 < 60
+[완료] HS Code 741980 처리 (메모리: 514.41 MB, 변화: +0.00 MB)
+[INFO] 3744 rows saved into 'korea_monthly_trade_forecast_v2' (Upsert by forecast_date).
+[저장완료] 26개 HS Code 예측 결과 저장
+
+============================================================
+[완료] Part 17/32 [442:469] (전체 874) 중 예측 없는 27개 | 총 27 | 성공 26 | 스킵 1 | 오류 0
+result  reason_type
+skip    길이 N개월 < N     1
+hs_code result       reason reason_type
+ 741980   skip 길이 59개월 < 60  길이 N개월 < N
+[로그] C:\Users\82108\OneDrive\바탕 화면\investment\investment_strategy\reports\trade_forecast\forecast_log_Part_20261229_2257.csv
+============================================================
+[확인] 이번에 새로 예측해 저장된 코드 26개, 아직 예측이 없는 코드 1개
+       741980
+       위 표의 이유를 보세요. '끊김'은 수출입 수집(V10)을 먼저 실행하면 풀립니다
+[0m
